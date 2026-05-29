@@ -1,17 +1,20 @@
 ### 1. Planificación y Gestión
+
 **Plan General**
-* [Introducción y Alcance](./01-planificacion-y-gestion/01-plan-general/01-introduccion-y-alcance.md)
-* [Estrategia Organizacional](./01-planificacion-y-gestion/01-plan-general/02-estrategia-organizacional.md)
-* [Recursos y Entornos](./01-planificacion-y-gestion/01-plan-general/03-recursos-y-entornos.md)
-* [Gestión de Riesgos](./01-planificacion-y-gestion/01-plan-general/04-gestion-de-riesgos.md)
+* [Introducción y Alcance](01-introduccion-y-alcance)
+* [Estrategia Organizacional](02-estrategia-organizacional)
+* [Recursos y Entornos](03-recursos-y-entornos)
+* [Gestión de Riesgos](04-gestion-de-riesgos)
 
 **Plan de Pruebas Unitarias**
-* [Documento Principal](./01-planificacion-y-gestion/02-plan-pruebas-unitarias/plan-pruebas-unitarias.md)
+* [Documento Principal](plan-pruebas-unitarias)
 
 ### 2. Diseño de Pruebas
-**Unitarias**
-* [Seguridad y Comms](./02-diseno-de-pruebas/unitarias/01-seguridad-usuarios-comms.md)
-* [Servicios Core](./02-diseno-de-pruebas/unitarias/02-servicios-core-negocio.md)
-* [Modelos PostGIS](./02-diseno-de-pruebas/unitarias/03-modelos-dominio-dto-postgis.md)
 
-### [Home](Home.md)
+**Unitarias**
+* [Seguridad y Comms](01-seguridad-usuarios-comms)
+* [Servicios Core](02-servicios-core-negocio)
+* [Modelos PostGIS](03-modelos-dominio-dto-postgis)
+
+---
+### [🏠 Inicio (Home)](Home)
