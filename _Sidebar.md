@@ -1,21 +1,18 @@
 ### 1. Planificación y Gestión
+*   **Plan General de Pruebas**
+    *   [[01 introduccion y alcance]]
+    *   [[02 estrategia organizacional]]
+    *   [[03 recursos y entornos]]
+    *   [[04 gestion de riesgos]]
+*   **Plan de Pruebas Unitarias**
+    *   [[plan pruebas unitarias]]
 
-**Plan General**
-* [Introducción y Alcance](01-introduccion-y-alcance)
-* [Estrategia Organizacional](02-estrategia-organizacional)
-* [Recursos y Entornos](03-recursos-y-entornos)
-* [Gestión de Riesgos](04-gestion-de-riesgos)
-
-**Plan de Pruebas Unitarias**
-* [Documento Principal](plan-pruebas-unitarias)
-
-### 2. Diseño de Pruebas
-
-**Unitarias**
-* [Seguridad y Comms](01-seguridad-usuarios-comms)
-* [Servicios Core](02-servicios-core-negocio)
-* [Modelos PostGIS](03-modelos-dominio-dto-postgis)
-
----
-
-### [Inicio (Home)](Home)
+### 2. Diseño de Pruebas (Hito 2)
+*   **Pruebas Unitarias (Backend)**
+    *   [[01 seguridad usuarios comms]]
+    *   [[02 servicios core negocio]]
+    *   [[03 modelos dominio dto postgis]]
+*   **Pruebas de Integración**
+    *   [[04 Plan de Pruebas de Integración]]
+*   **Pruebas Funcionales (Caja Negra)**
+    *   [[05 Diseño de Casos de Prueba Funcionales]]
