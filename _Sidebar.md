@@ -46,6 +46,3 @@
     *   [[06 ejecucion gobernanza organizaciones equipos]]
     *   [[07 ejecucion comunicacion notificaciones]]
 
-###  4. Cobertura
-    *   [[Cobertura Pruebas Unitarias]]
-
