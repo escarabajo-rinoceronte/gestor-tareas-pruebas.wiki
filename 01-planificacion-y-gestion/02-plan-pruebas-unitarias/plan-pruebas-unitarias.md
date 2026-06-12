@@ -20,26 +20,24 @@
 
 ## Índice
 
-## Índice
-
-1. [Introducción](#1-introduccion)
+1. [Introducción](#1-introducción)
 2. [Objetivo del Plan de Pruebas Unitarias](#2-objetivo-del-plan-de-pruebas-unitarias)
 3. [Alcance de las Pruebas Unitarias](#3-alcance-de-las-pruebas-unitarias)
 4. [Elementos de Prueba](#4-elementos-de-prueba)
-5. [Módulos y Suites Unitarias Cubiertas](#5-modulos-y-suites-unitarias-cubiertas)
+5. [Módulos y Suites Unitarias Cubiertas](#5-módulos-y-suites-unitarias-cubiertas)
 6. [Fuera de Alcance](#6-fuera-de-alcance)
 7. [Estrategia de Pruebas Unitarias](#7-estrategia-de-pruebas-unitarias)
 8. [Entorno de Pruebas](#8-entorno-de-pruebas)
 9. [Herramientas y Frameworks](#9-herramientas-y-frameworks)
 10. [Datos de Prueba, Mocks y Dependencias Controladas](#10-datos-de-prueba-mocks-y-dependencias-controladas)
 11. [Criterios de Entrada y Salida](#11-criterios-de-entrada-y-salida)
-12. [Métricas y Cobertura Esperada](#12-metricas-y-cobertura-esperada)
-13. [Riesgos y Mitigación](#13-riesgos-y-mitigacion)
-14. [Trazabilidad con GitHub](#14-trazabilidad-con-github)
+12. [Métricas y Cobertura Esperada](#12-métricas-y-cobertura-esperada)
+13. [Riesgos y Mitigación](#13-riesgos-y-mitigación)
+14. [Trazabilidad con GitHub Issues, Pull Requests, Wiki y Actions](#14-trazabilidad-con-github-issues-pull-requests-wiki-y-actions)
 15. [Cronograma del Sprint 2](#15-cronograma-del-sprint-2)
 16. [Roles y Responsabilidades](#16-roles-y-responsabilidades)
 17. [Entregables del Plan](#17-entregables-del-plan)
-18. [Conclusiones](#18-conclusiones)
+18. [Conclusiones del Plan](#18-conclusiones-del-plan)
 19. [Referencias](#19-referencias)
 
 ---
@@ -225,11 +223,9 @@ Cuando una prueba dependa de una base de datos real, se deberá justificar si si
 
 ## 7.3 Aislamiento de dependencias en pruebas unitarias
 
-![Estrategia de aislamiento de pruebas unitarias](../../02-diseno-de-pruebas/unitarias/img/estrategia-aislamiento.png)
+<img src="https://raw.githubusercontent.com/wiki/escarabajo-rinoceronte/gestor-tareas-pruebas/02-diseno-de-pruebas/unitarias/img/estrategia-aislamiento.png" alt="Estrategia de aislamiento de pruebas unitarias" width="900">
 
 *Figura 1. Representación del aislamiento de dependencias externas mediante mocks, fixtures y datos controlados durante la ejecución de pruebas unitarias.*
-
-La imagen anterior representa la separación entre la unidad bajo prueba, los datos controlados, los mocks y las dependencias externas que no deben ejecutarse directamente durante una prueba unitaria.
 
 ## 7.4 Niveles de prioridad
 
@@ -464,11 +460,11 @@ El flujo recomendado es:
 8. Documentar el avance o resultado en GitHub Wiki.
 9. Realizar merge si los criterios de aceptación se cumplen.
 
-## 14.2 Flujo de trabajo del equipo en GitHub
+## 14.2 Flujo de trabajo en GitHub Projects
 
-![Flujo de trabajo del equipo en GitHub](img/flujo-trabajo-equipo.png)
+<img src="https://raw.githubusercontent.com/wiki/escarabajo-rinoceronte/gestor-tareas-pruebas/01-planificacion-y-gestion/02-plan-pruebas-unitarias/img/flujo-en-github-projects.png" alt="Flujo de trabajo en GitHub Projects" width="900">
 
-*Figura 2. Flujo de trabajo utilizado por el equipo para relacionar Issues, ramas, Pull Requests, revisión, Wiki y evidencias.*
+*Figura 2. Flujo de trabajo utilizado para organizar tareas, estados, responsables y seguimiento del Sprint 2 mediante GitHub Projects.*
 
 ## 14.3 Matriz de trazabilidad unitarias
 
