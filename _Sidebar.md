@@ -7,7 +7,6 @@
 *   **Planes Específicos de Pruebas**
     *   [[plan pruebas unitarias]]
     *   [[04 Plan de Pruebas de Integración]]
-    *   [[05 Plan de Pruebas Funcionales]]
 
 ---
 
