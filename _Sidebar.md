@@ -47,5 +47,5 @@
     *   [[07 ejecucion comunicacion notificaciones]]
 
 ###  4. Cobertura
-    *   [[Informe de Ejecución de Pruebas Unitarias]]
+    *   [[Cobertura Pruebas Unitarias]]
 
