@@ -2,11 +2,28 @@
 
 Bienvenidos a la documentación oficial de pruebas del proyecto HOT OSM Tasking Manager. Aquí se centraliza la planificación, diseño, ejecución y trazabilidad del proceso de pruebas del equipo.
 
+##  Matriz del Equipo (Sprint 2)
+Trabajamos bajo el marco ágil Scrum, con roles definidos para asegurar la independencia entre el análisis, diseño y ejecución de pruebas:
+
+| Integrante | Rol Asignado | Responsabilidad Principal |
+| :--- | :--- | :--- |
+| **Dolly Mollo** |  **Test Lead** | Dirección del Sprint, revisión documental y gestión de tablero. |
+| **Alexandra Quispe** |  **Test Analyst** | Análisis de requisitos, definición de módulos y documentación. |
+| **Jhonatan Arias** |  **Test Analyst** | Análisis de cobertura y documentación técnica. |
+| **Jorge Mamani** |  **Test Designer** | Diseño de pruebas funcionales (Caja Negra). |
+| **Yordano Boza** |  **Test Designer** | Diseño de pruebas funcionales (Caja Negra). |
+| **Paul Cari** |  **Test Architect** | Configuración de entorno Docker, CI/CD y dependencias. |
+
 ## Accesos Rápidos
 
-* [Plan General de Pruebas](01-introduccion-y-alcance)
-* [Plan de Pruebas Unitarias](plan-pruebas-unitarias)
-* [Diseño de Pruebas Unitarias - Seguridad, Usuarios y Comunicación](01-seguridad-usuarios-comms)
-* [Diseño de Pruebas Unitarias - Servicios Core](02-servicios-core-negocio)
-* [Diseño de Pruebas Unitarias - Modelos, DTOs y PostGIS](03-modelos-dominio-dto-postgis)
-* [Plan de Pruebas de Integración](04-Plan-de-Pruebas-de-Integración)
+Navega directamente a los documentos clave de nuestra evaluación:
+
+###  1. Planificación
+*  [Plan General de Pruebas](01-introduccion-y-alcance)
+*  [Estrategia Organizacional y Riesgos](02-estrategia-organizacional)
+
+###  2. Diseño y Ejecución (Hito 2)
+*  [Plan de Pruebas Unitarias (Backend y Frontend)](plan-pruebas-unitarias)
+*  [Diseño de Casos de Prueba Funcionales (Caja Negra)](05-Diseño-de-Casos-de-Prueba-Funcionales)
+*  [Plan de Pruebas de Integración](04-Plan-de-Pruebas-de-Integración)
+*  [Informe de Ejecución de Pruebas Unitarias](Informe-de-Ejecución-de-Pruebas-Unitarias)
