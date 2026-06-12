@@ -9,7 +9,7 @@ El proyecto adopta un enfoque de pruebas estructurado de **"Abajo hacia Arriba" 
 ### 1.1. Ciclo de Vida Organizacional de las Pruebas
 Todas las pruebas, independientemente de su nivel (Unitaria, Integración, Sistema), seguirán el siguiente flujo estándar estipulado por el equipo QA.
 
-![Flujo de trabajo con Wiki](/tests-docs/01-plan-de-pruebas/01-plan-general/img/workflow-wiki.png) 
+![Flujo de trabajo con Wiki](01-plan-de-pruebas/01-plan-general/img/workflow-wiki.png) 
 
 *(Propósito del diagrama: Establecer la regla inquebrantable de que ninguna prueba se codifica sin antes haber sido diseñada y aprobada en la Wiki de QA).*
 

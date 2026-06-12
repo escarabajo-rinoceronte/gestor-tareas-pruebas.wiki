@@ -14,7 +14,7 @@
 
 | Evidencia |
 | :-- |
-| Tarea bloqueada por Validator<br><a href="#--------"><img src="/tests-docs/03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4001-01-01.png" width="800px" alt="CP-4001-01 - Tarea en pantalla de validación"></a><br>Pantalla de control de calidad de la tarea exitosamente bloqueada. |
+| Tarea bloqueada por Validator<br><a href="#--------"><img src="03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4001-01-01.png" width="800px" alt="CP-4001-01 - Tarea en pantalla de validación"></a><br>Pantalla de control de calidad de la tarea exitosamente bloqueada. |
 
 ---
 
@@ -30,7 +30,7 @@
 
 | Evidencia |
 | :-- |
-| Bloqueo a la auto-validación<br><a href="#--------"><img src="/tests-docs/03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4001-02-01.png" width="800px" alt="CP-4001-02 - Error prevención de auto validación"></a><br>Mensaje del sistema impidiendo el flujo de validación. |
+| Bloqueo a la auto-validación<br><a href="#--------"><img src="03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4001-02-01.png" width="800px" alt="CP-4001-02 - Error prevención de auto validación"></a><br>Mensaje del sistema impidiendo el flujo de validación. |
 
 ---
 
@@ -48,7 +48,7 @@
 
 | Evidencia |
 | :-- |
-| Confirmación y estado Validated<br><a href="#--------"><img src="/tests-docs/03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4002-01-01.png" width="800px" alt="CP-4002-01 - Tarea válida"></a><br>Pantalla del proyecto con la tarea ya figurando como validada exitosamente. |
+| Confirmación y estado Validated<br><a href="#--------"><img src="03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4002-01-01.png" width="800px" alt="CP-4002-01 - Tarea válida"></a><br>Pantalla del proyecto con la tarea ya figurando como validada exitosamente. |
 
 ---
 
@@ -64,7 +64,7 @@
 
 | Evidencia |
 | :-- |
-| Confirmación de Invalidación<br><a href="#--------"><img src="/tests-docs/03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4002-02-01.png" width="800px" alt="CP-4002-02 - Tarea rechazada"></a><br>El mapa refleja la tarea invalidada con el comentario asociado en historial temporal. |
+| Confirmación de Invalidación<br><a href="#--------"><img src="03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4002-02-01.png" width="800px" alt="CP-4002-02 - Tarea rechazada"></a><br>El mapa refleja la tarea invalidada con el comentario asociado en historial temporal. |
 
 ---
 
@@ -82,4 +82,4 @@
 
 | Evidencia |
 | :-- |
-| Historial y reversión<br><a href="#--------"><img src="/tests-docs/03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4003-01-01.png" width="800px" alt="CP-4003-01 - Acción deshecha"></a><br>Reflejo del historial retractando validaciones pasadas por Undo. |
+| Historial y reversión<br><a href="#--------"><img src="03-ejecucion-de-pruebas/funcionales/img/MOD-04-validacion/cp-4003-01-01.png" width="800px" alt="CP-4003-01 - Acción deshecha"></a><br>Reflejo del historial retractando validaciones pasadas por Undo. |
