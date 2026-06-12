@@ -18,12 +18,18 @@ Trabajamos bajo el marco ágil Scrum, con roles definidos para asegurar la indep
 
 Navega directamente a los documentos clave de nuestra evaluación:
 
-###  1. Planificación
+###  1. Plan de pruebas
+
+#### 1.1. Plan general
+
 *  [Plan General de Pruebas](01-introduccion-y-alcance)
 *  [Estrategia Organizacional y Riesgos](02-estrategia-organizacional)
+*  [Recursos y Entornos](03-recursos-y-entornos)
 
-###  2. Diseño y Ejecución (Hito 2)
+###  2. Diseño de pruebas
 *  [Plan de Pruebas Unitarias (Backend y Frontend)](plan-pruebas-unitarias)
 *  [Diseño de Casos de Prueba Funcionales (Caja Negra)](05-Diseño-de-Casos-de-Prueba-Funcionales)
 *  [Plan de Pruebas de Integración](04-Plan-de-Pruebas-de-Integración)
 *  [Informe de Ejecución de Pruebas Unitarias](Informe-de-Ejecución-de-Pruebas-Unitarias)
+
+### 3. Ejecución de pruebas
