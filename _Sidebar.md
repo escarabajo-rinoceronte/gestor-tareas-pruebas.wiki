@@ -45,3 +45,7 @@
     *   [[05 ejecucion administracion de proyectos]]
     *   [[06 ejecucion gobernanza organizaciones equipos]]
     *   [[07 ejecucion comunicacion notificaciones]]
+
+###  4. Cobertura
+    *   [[Informe de Ejecución de Pruebas Unitarias]]
+
