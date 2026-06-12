@@ -36,7 +36,7 @@
 *   **Módulos del sistema**
 
     *   [[01 seguridad usuarios comms]]
-    *   [[02 servicios core negocios]]
+    *   [[02 servicios core negocio]]
     *   [[03 modelos dominio dto postgis]]
  
 ---
