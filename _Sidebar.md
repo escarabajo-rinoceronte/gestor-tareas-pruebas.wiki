@@ -4,6 +4,11 @@
     *   [[02 estrategia organizacional]]
     *   [[03 recursos y entornos]]
     *   [[04 gestion de riesgos]]
+    
+*   **Entorno de Pruebas y Roles**
+    *   [[entorno pruebas linux]]
+    *   [[especificacion roles sistema]]
+    *   [[entorno pruebas software]]
 
 *   **Plan de pruebas unitarias**
     *   [[plan pruebas unitarias]]
