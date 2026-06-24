@@ -156,7 +156,7 @@ Durante la ejecución se comprobó que el sistema valida la entrada geográfica 
 #### Evidencia CP-MOD5-006 — Archivo GeoJSON vacío utilizado
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-006-01-archivo-geojson-vacio.png" alt="CP-MOD5-006 - Archivo GeoJSON vacío utilizado" width="650">
+  <img src="uploads/CP-MOD5-006-01-archivo-geojson-vacio.png" alt="CP-MOD5-006 - Archivo GeoJSON vacío utilizado" width="650">
 </p>
 
 Se observa el archivo GeoJSON utilizado como dato de prueba, el cual no contiene información geográfica ni geometría válida para definir el Área de Interés.
@@ -164,7 +164,7 @@ Se observa el archivo GeoJSON utilizado como dato de prueba, el cual no contiene
 #### Evidencia CP-MOD5-006 — Error al cargar archivo GeoJSON vacío
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-006-02-error-archivo-geojson-vacio.png" alt="CP-MOD5-006 - Error al cargar archivo GeoJSON vacío" width="400">
+  <img src="uploads/CP-MOD5-006-02-error-archivo-geojson-vacio.png" alt="CP-MOD5-006 - Error al cargar archivo GeoJSON vacío" width="400">
 </p>
 
 Se evidencia que el sistema rechaza el archivo GeoJSON vacío y muestra un error de validación, impidiendo continuar con el flujo de creación del proyecto.
@@ -188,7 +188,7 @@ Durante la ejecución se comprobó que el sistema valida el contenido del archiv
 #### Evidencia CP-MOD5-007 — GeoJSON con AOI fuera del área permitida
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-007-01-aoi-grande-geojson.png" alt="CP-MOD5-007 - GeoJSON con AOI fuera del área permitida" width="250">
+  <img src="uploads/CP-MOD5-007-01-aoi-grande-geojson.png" alt="CP-MOD5-007 - GeoJSON con AOI fuera del área permitida" width="250">
 </p>
 
 Se observa el contenido del archivo GeoJSON utilizado como dato de prueba. Aunque el archivo tiene una estructura válida, representa un Área de Interés demasiado grande para las restricciones esperadas del sistema.
@@ -196,7 +196,7 @@ Se observa el contenido del archivo GeoJSON utilizado como dato de prueba. Aunqu
 #### Evidencia CP-MOD5-007 — Validación de AOI fuera del área permitida
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-007-02-validacion-aoi-grande.png" alt="CP-MOD5-007 - Validación de AOI fuera del área permitida" width="550">
+  <img src="uploads/CP-MOD5-007-02-validacion-aoi-grande.png" alt="CP-MOD5-007 - Validación de AOI fuera del área permitida" width="550">
 </p>
 
 Se evidencia que el sistema no permitió avanzar con el AOI cargado, mostrando una validación o bloqueo asociado al tamaño o restricciones del Área de Interés.
@@ -291,7 +291,7 @@ Se evidencia que el sistema aceptó la información ingresada y mostró el mensa
 #### Evidencia CP-MOD5-010 — Nombre inicial del proyecto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-010-01-nombre-proyecto-inicial.png" alt="CP-MOD5-010 - Nombre inicial del proyecto" width="300">
+  <img src="uploads/CP-MOD5-010-01-nombre-proyecto-inicial.png" alt="CP-MOD5-010 - Nombre inicial del proyecto" width="300">
 </p>
 
 Se observa el nombre inicial del proyecto antes de realizar la modificación desde la pantalla de edición.
@@ -299,7 +299,7 @@ Se observa el nombre inicial del proyecto antes de realizar la modificación des
 #### Evidencia CP-MOD5-010 — Nombre del proyecto modificado
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-010-02-nombre-proyecto-modificado.png" alt="CP-MOD5-010 - Nombre del proyecto modificado" width="600">
+  <img src="uploads/CP-MOD5-010-02-nombre-proyecto-modificado.png" alt="CP-MOD5-010 - Nombre del proyecto modificado" width="600">
 </p>
 
 Se evidencia que el usuario ingresó un nuevo nombre válido para el proyecto antes de guardar los cambios.
@@ -307,7 +307,7 @@ Se evidencia que el usuario ingresó un nuevo nombre válido para el proyecto an
 #### Evidencia CP-MOD5-010 — Nombre actualizado guardado correctamente
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-010-03-nombre-proyecto-guardado.png" alt="CP-MOD5-010 - Nombre actualizado guardado correctamente" width="300">
+  <img src="uploads/CP-MOD5-010-03-nombre-proyecto-guardado.png" alt="CP-MOD5-010 - Nombre actualizado guardado correctamente" width="300">
 </p>
 
 Se evidencia que el sistema guardó correctamente el nuevo nombre del proyecto y lo muestra actualizado en la interfaz.
@@ -331,7 +331,7 @@ Durante la ejecución se comprobó que el sistema permite editar el nombre de un
 #### Evidencia CP-MOD5-011 — Descripción corta inicial
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-011-01-descripcion-corta-inicial.png" alt="CP-MOD5-011 - Descripción corta inicial" width="500">
+  <img src="uploads/CP-MOD5-011-01-descripcion-corta-inicial.png" alt="CP-MOD5-011 - Descripción corta inicial" width="500">
 </p>
 
 Se observa la descripción corta del proyecto antes de realizar la modificación.
@@ -339,7 +339,7 @@ Se observa la descripción corta del proyecto antes de realizar la modificación
 #### Evidencia CP-MOD5-011 — Descripción corta modificada
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-011-02-descripcion-corta-modificada.png" alt="CP-MOD5-011 - Descripción corta modificada" width="500">
+  <img src="uploads/CP-MOD5-011-02-descripcion-corta-modificada.png" alt="CP-MOD5-011 - Descripción corta modificada" width="500">
 </p>
 
 Se evidencia que el usuario ingresó una nueva descripción corta válida en la pantalla de edición del proyecto.
@@ -347,7 +347,7 @@ Se evidencia que el usuario ingresó una nueva descripción corta válida en la 
 #### Evidencia CP-MOD5-011 — Confirmación de guardado correcto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-011-03-descripcion-corta-guardada.png" alt="CP-MOD5-011 - Confirmación de guardado correcto" width="500">
+  <img src="uploads/CP-MOD5-011-03-descripcion-corta-guardada.png" alt="CP-MOD5-011 - Confirmación de guardado correcto" width="500">
 </p>
 
 Se evidencia que el sistema mostró una notificación de guardado correcto, confirmando que la modificación de la descripción corta fue procesada exitosamente.
@@ -371,7 +371,7 @@ Durante la ejecución se comprobó que el sistema permite editar la descripción
 #### Evidencia CP-MOD5-012 — Instrucciones detalladas iniciales
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-012-01-instrucciones-detalladas-inicial.png" alt="CP-MOD5-012 - Instrucciones detalladas iniciales" width="450">
+  <img src="uploads/CP-MOD5-012-01-instrucciones-detalladas-inicial.png" alt="CP-MOD5-012 - Instrucciones detalladas iniciales" width="450">
 </p>
 
 Se observa el contenido inicial de las instrucciones detalladas del proyecto antes de realizar la modificación.
@@ -379,7 +379,7 @@ Se observa el contenido inicial de las instrucciones detalladas del proyecto ant
 #### Evidencia CP-MOD5-012 — Instrucciones detalladas modificadas
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-012-02-instrucciones-detalladas-modificadas.png" alt="CP-MOD5-012 - Instrucciones detalladas modificadas" width="450">
+  <img src="uploads/CP-MOD5-012-02-instrucciones-detalladas-modificadas.png" alt="CP-MOD5-012 - Instrucciones detalladas modificadas" width="450">
 </p>
 
 Se evidencia que el usuario ingresó nuevas instrucciones detalladas válidas desde la pantalla de edición del proyecto.
@@ -387,7 +387,7 @@ Se evidencia que el usuario ingresó nuevas instrucciones detalladas válidas de
 #### Evidencia CP-MOD5-012 — Instrucciones detalladas guardadas correctamente
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-012-03-instrucciones-detalladas-guardadas.png" alt="CP-MOD5-012 - Instrucciones detalladas guardadas correctamente" width="650">
+  <img src="uploads/CP-MOD5-012-03-instrucciones-detalladas-guardadas.png" alt="CP-MOD5-012 - Instrucciones detalladas guardadas correctamente" width="650">
 </p>
 
 Se evidencia que el sistema mostró o mantuvo las instrucciones detalladas actualizadas, confirmando que la modificación fue procesada correctamente.
@@ -411,7 +411,7 @@ Durante la ejecución se comprobó que el sistema permite editar las instruccion
 #### Evidencia CP-MOD5-013 — Configuración sin modificación
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-013-01-configuracion-sin-modificacion.png" alt="CP-MOD5-013 - Configuración sin modificación" width="650">
+  <img src="uploads/CP-MOD5-013-01-configuracion-sin-modificacion.png" alt="CP-MOD5-013 - Configuración sin modificación" width="650">
 </p>
 
 Se observa la pantalla de configuración del proyecto sin modificaciones visibles realizadas por el usuario antes de ejecutar la acción de guardado.
@@ -419,7 +419,7 @@ Se observa la pantalla de configuración del proyecto sin modificaciones visible
 #### Evidencia CP-MOD5-013 — Confirmación de guardado sin cambios
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-013-02-confirmacion-guardado-sin-cambios.png" alt="CP-MOD5-013 - Confirmación de guardado sin cambios" width="650">
+  <img src="uploads/CP-MOD5-013-02-confirmacion-guardado-sin-cambios.png" alt="CP-MOD5-013 - Confirmación de guardado sin cambios" width="650">
 </p>
 
 Se evidencia que el sistema mostró una confirmación de guardado correcto aun cuando no se realizaron cambios visibles en la configuración del proyecto.
@@ -479,7 +479,7 @@ Se evidencia que el sistema guardó correctamente el cambio de estado y confirm�
 #### Evidencia CP-MOD5-015 — Proyecto en borrador con información incompleta
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-015-01-proyecto-borrador-incompleto.png" alt="CP-MOD5-015 - Proyecto en borrador con información incompleta" width="350">
+  <img src="uploads/CP-MOD5-015-01-proyecto-borrador-incompleto.png" alt="CP-MOD5-015 - Proyecto en borrador con información incompleta" width="350">
 </p>
 
 Se observa el proyecto en estado de edición/borrador con información obligatoria incompleta antes de intentar su publicación.
@@ -487,7 +487,7 @@ Se observa el proyecto en estado de edición/borrador con información obligator
 #### Evidencia CP-MOD5-015 — Intento de publicación del proyecto incompleto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-015-02-intento-publicacion-incompleta.png" alt="CP-MOD5-015 - Intento de publicación incompleta" width="350">
+  <img src="uploads/CP-MOD5-015-02-intento-publicacion-incompleta.png" alt="CP-MOD5-015 - Intento de publicación incompleta" width="350">
 </p>
 
 Se evidencia el intento de cambiar el estado del proyecto a publicado sin contar con toda la información obligatoria requerida.
@@ -495,7 +495,7 @@ Se evidencia el intento de cambiar el estado del proyecto a publicado sin contar
 #### Evidencia CP-MOD5-015 — Validación por información incompleta
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-015-03-validacion-publicacion-incompleta.png" alt="CP-MOD5-015 - Validación por información incompleta" width="450">
+  <img src="uploads/CP-MOD5-015-03-validacion-publicacion-incompleta.png" alt="CP-MOD5-015 - Validación por información incompleta" width="450">
 </p>
 
 Se evidencia que el sistema mostró un mensaje de validación indicando que faltaba información obligatoria, impidiendo la publicación del proyecto.
@@ -519,7 +519,7 @@ Durante la ejecución se comprobó que el sistema valida la información obligat
 #### Evidencia CP-MOD5-016 — Proyecto en estado publicado
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-016-01-proyecto-estado-publicado.png" alt="CP-MOD5-016 - Proyecto en estado publicado" width="350">
+  <img src="uploads/CP-MOD5-016-01-proyecto-estado-publicado.png" alt="CP-MOD5-016 - Proyecto en estado publicado" width="350">
 </p>
 
 Se observa que el proyecto se encontraba inicialmente en estado **Publicado** antes de realizar la modificación.
@@ -527,7 +527,7 @@ Se observa que el proyecto se encontraba inicialmente en estado **Publicado** an
 #### Evidencia CP-MOD5-016 — Cambio de estado a borrador
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-016-02-cambio-estado-borrador.png" alt="CP-MOD5-016 - Cambio de estado a borrador" width="350">
+  <img src="uploads/CP-MOD5-016-02-cambio-estado-borrador.png" alt="CP-MOD5-016 - Cambio de estado a borrador" width="350">
 </p>
 
 Se evidencia que el usuario seleccionó el estado **Borrador** desde la pantalla de edición del proyecto.
@@ -535,7 +535,7 @@ Se evidencia que el usuario seleccionó el estado **Borrador** desde la pantalla
 #### Evidencia CP-MOD5-016 — Estado borrador guardado correctamente
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-016-03-estado-borrador-guardado.png" alt="CP-MOD5-016 - Estado borrador guardado correctamente" width="450">
+  <img src="uploads/CP-MOD5-016-03-estado-borrador-guardado.png" alt="CP-MOD5-016 - Estado borrador guardado correctamente" width="450">
 </p>
 
 Se evidencia que el sistema guardó correctamente el cambio de estado, manteniendo el proyecto como **Borrador** después de la actualización.
@@ -669,7 +669,7 @@ Se evidencia que el sistema ejecutó correctamente la transferencia de propiedad
 #### Evidencia CP-MOD5-020 — Dificultad inicial del proyecto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-020-01-dificultad-inicial.png" alt="CP-MOD5-020 - Dificultad inicial del proyecto" width="450">
+  <img src="uploads/CP-MOD5-020-01-dificultad-inicial.png" alt="CP-MOD5-020 - Dificultad inicial del proyecto" width="450">
 </p>
 
 Se observa la dificultad inicial configurada en el proyecto antes de realizar la modificación.
@@ -677,7 +677,7 @@ Se observa la dificultad inicial configurada en el proyecto antes de realizar la
 #### Evidencia CP-MOD5-020 — Dificultad modificada
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-020-02-dificultad-modificada.png" alt="CP-MOD5-020 - Dificultad modificada" width="450">
+  <img src="uploads/CP-MOD5-020-02-dificultad-modificada.png" alt="CP-MOD5-020 - Dificultad modificada" width="450">
 </p>
 
 Se evidencia que el usuario seleccionó una nueva dificultad válida desde la pantalla de edición del proyecto.
@@ -685,7 +685,7 @@ Se evidencia que el usuario seleccionó una nueva dificultad válida desde la pa
 #### Evidencia CP-MOD5-020 — Dificultad guardada correctamente
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-020-03-dificultad-guardada.png" alt="CP-MOD5-020 - Dificultad guardada correctamente" width="250">
+  <img src="uploads/CP-MOD5-020-03-dificultad-guardada.png" alt="CP-MOD5-020 - Dificultad guardada correctamente" width="250">
 </p>
 
 Se evidencia que el sistema guardó correctamente el cambio de dificultad del proyecto, sin mostrar errores visibles.
@@ -709,7 +709,7 @@ Durante la ejecución se comprobó que el sistema permite modificar la dificulta
 #### Evidencia CP-MOD5-021 — Prioridad inicial del proyecto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-021-01-prioridad-inicial.png" alt="CP-MOD5-021 - Prioridad inicial del proyecto" width="550">
+  <img src="uploads/CP-MOD5-021-01-prioridad-inicial.png" alt="CP-MOD5-021 - Prioridad inicial del proyecto" width="550">
 </p>
 
 Se observa la prioridad inicial configurada en el proyecto antes de realizar la modificación.
@@ -717,7 +717,7 @@ Se observa la prioridad inicial configurada en el proyecto antes de realizar la 
 #### Evidencia CP-MOD5-021 — Prioridad modificada
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-021-02-prioridad-modificada.png" alt="CP-MOD5-021 - Prioridad modificada" width="550">
+  <img src="uploads/CP-MOD5-021-02-prioridad-modificada.png" alt="CP-MOD5-021 - Prioridad modificada" width="550">
 </p>
 
 Se evidencia que el usuario seleccionó una nueva prioridad válida desde la pantalla de edición del proyecto.
@@ -725,7 +725,7 @@ Se evidencia que el usuario seleccionó una nueva prioridad válida desde la pan
 #### Evidencia CP-MOD5-021 — Prioridad guardada correctamente
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-021-03-prioridad-guardada.png" alt="CP-MOD5-021 - Prioridad guardada correctamente" width="650">
+  <img src="uploads/CP-MOD5-021-03-prioridad-guardada.png" alt="CP-MOD5-021 - Prioridad guardada correctamente" width="650">
 </p>
 
 Se evidencia que el sistema guardó correctamente el cambio de prioridad del proyecto, sin mostrar errores visibles.
@@ -856,7 +856,7 @@ Se evidencia que el usuario seleccionó la fuente de imágenes **Bing** y que el
 #### Evidencia CP-MOD5-025 — Opción de eliminar proyecto
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-025-01-opcion-eliminar-proyecto.png" alt="CP-MOD5-025 - Opción de eliminar proyecto" width="450">
+  <img src="uploads/CP-MOD5-025-01-opcion-eliminar-proyecto.png" alt="CP-MOD5-025 - Opción de eliminar proyecto" width="450">
 </p>
 
 Se observa la opción disponible para iniciar la eliminación del proyecto desde la interfaz de administración.
@@ -864,7 +864,7 @@ Se observa la opción disponible para iniciar la eliminación del proyecto desde
 #### Evidencia CP-MOD5-025 — Confirmación de eliminación
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-025-02-confirmacion-eliminacion.png" alt="CP-MOD5-025 - Confirmación de eliminación" width="450">
+  <img src="uploads/CP-MOD5-025-02-confirmacion-eliminacion.png" alt="CP-MOD5-025 - Confirmación de eliminación" width="450">
 </p>
 
 Se evidencia que el sistema muestra una ventana o mensaje de confirmación antes de ejecutar la eliminación del proyecto.
@@ -872,7 +872,7 @@ Se evidencia que el sistema muestra una ventana o mensaje de confirmación antes
 #### Evidencia CP-MOD5-025 — Cancelación de eliminación
 
 <p align="center">
-  <img src="./img/MOD-0005-administracion-proyectos/CP-MOD5-025-03-cancelacion-eliminacion.png" alt="CP-MOD5-025 - Cancelación de eliminación" width="300">
+  <img src="uploads/CP-MOD5-025-03-cancelacion-eliminacion.png" alt="CP-MOD5-025 - Cancelación de eliminación" width="300">
 </p>
 
 Se evidencia que la operación de eliminación fue cancelada y que el proyecto continuó disponible en el sistema.
