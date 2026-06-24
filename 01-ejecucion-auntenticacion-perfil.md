@@ -14,8 +14,8 @@
 
 | Evidencia |
 | :-- |
-| Redirección y Autorización en OSM<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1001-01-osm-auth.png" width="800px" alt="CP-1001-01 - Redirección y autorización en OpenStreetMap"></a><br>Vista de la interfaz externa de OpenStreetMap solicitando permisos de acceso. |
-| Dashboard con Sesión Activa<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1001-01-dashboard.png" width="800px" alt="CP-1001-01 - Dashboard con sesión activa"></a><br>Interfaz del Tasking Manager en estado SesionActiva con el perfil del Mapper cargado. |
+| Redirección y Autorización en OSM<br><a href="#--------"><img src="uploads/CP-1001-01-osm-auth.png" width="800px" alt="CP-1001-01 - Redirección y autorización en OpenStreetMap"></a><br>Vista de la interfaz externa de OpenStreetMap solicitando permisos de acceso. |
+| Dashboard con Sesión Activa<br><a href="#--------"><img src="uploads/CP-1001-01-dashboard.png" width="800px" alt="CP-1001-01 - Dashboard con sesión activa"></a><br>Interfaz del Tasking Manager en estado SesionActiva con el perfil del Mapper cargado. |
 
 ---
 
@@ -31,7 +31,7 @@
 
 | Evidencia |
 | :-- |
-| Cancelación de Autorización<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1001-02-cancel.png" width="800px" alt="CP-1001-02 - Cancelación de autorización en OSM"></a><br>Clic en el botón 'Denegar' dentro de la pasarela de OSM. |
+| Cancelación de Autorización<br><a href="#--------"><img src="uploads/CP-1001-02-cancel.png" width="800px" alt="CP-1001-02 - Cancelación de autorización en OSM"></a><br>Clic en el botón 'Denegar' dentro de la pasarela de OSM. |
 
 ---
 
@@ -47,7 +47,7 @@
 
 | Evidencia |
 | :-- |
-| Cierre de Sesión Exitoso<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1001-03-logout.png" width="800px" alt="CP-1001-03 - Cierre de sesión exitoso"></a><br>Confirmación visual de la Landing Page pública tras destruir la sesión local. |
+| Cierre de Sesión Exitoso<br><a href="#--------"><img src="uploads/CP-1001-03-logout.png" width="800px" alt="CP-1001-03 - Cierre de sesión exitoso"></a><br>Confirmación visual de la Landing Page pública tras destruir la sesión local. |
 
 ---
 
@@ -65,7 +65,7 @@
 
 | Evidencia |
 | :-- |
-| Perfil con Nivel Base Beginner<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1002-01-nivel-beginner-base.png" width="800px" alt="CP-1002-01 - Perfil inicial con nivel BEGINNER"></a><br>Captura de la pantalla de perfil mostrando el contador de cambios en 0 y la etiqueta BEGINNER activa. |
+| Perfil con Nivel Base Beginner<br><a href="#--------"><img src="uploads/CP-1002-01-nivel-beginner-base.png" width="800px" alt="CP-1002-01 - Perfil inicial con nivel BEGINNER"></a><br>Captura de la pantalla de perfil mostrando el contador de cambios en 0 y la etiqueta BEGINNER activa. |
 
 ---
 
@@ -81,7 +81,7 @@
 
 | Evidencia |
 | :-- |
-| Perfil en Límite Superior Beginner<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1002-02-nivel-beginner-tope.png" width="800px" alt="CP-1002-02 - Perfil en límite superior BEGINNER"></a><br>Captura de la interfaz de usuario con 250 cambios reflejando el tope del rango inicial. |
+| Perfil en Límite Superior Beginner<br><a href="#--------"><img src="uploads/CP-1002-02-nivel-beginner-tope.png" width="800px" alt="CP-1002-02 - Perfil en límite superior BEGINNER"></a><br>Captura de la interfaz de usuario con 250 cambios reflejando el tope del rango inicial. |
 
 ---
 
@@ -97,7 +97,7 @@
 
 | Evidencia |
 | :-- |
-| Transición a Nivel Intermediate<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1002-03-cambio-intermediate.png" width="800px" alt="CP-1002-03 - Interfaz con medalla INTERMEDIATE"></a><br>Captura de la medalla actualizada a INTERMEDIATE inmediatamente tras cruzar el límite fronterizo. |
+| Transición a Nivel Intermediate<br><a href="#--------"><img src="uploads/CP-1002-03-cambio-intermediate.png" width="800px" alt="CP-1002-03 - Interfaz con medalla INTERMEDIATE"></a><br>Captura de la medalla actualizada a INTERMEDIATE inmediatamente tras cruzar el límite fronterizo. |
 
 ---
 
@@ -113,7 +113,7 @@
 
 | Evidencia |
 | :-- |
-| Perfil en Límite de Clase Intermedia<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1002-04-intermediate-tope.png" width="800px" alt="CP-1002-04 - Perfil en tope de INTERMEDIATE"></a><br>Vista del perfil del Mapper con el contador exactamente en 1000 cambios y la etiqueta intermedia estable. |
+| Perfil en Límite de Clase Intermedia<br><a href="#--------"><img src="uploads/CP-1002-04-intermediate-tope.png" width="800px" alt="CP-1002-04 - Perfil en tope de INTERMEDIATE"></a><br>Vista del perfil del Mapper con el contador exactamente en 1000 cambios y la etiqueta intermedia estable. |
 
 ---
 
@@ -129,7 +129,7 @@
 
 | Evidencia |
 | :-- |
-| Medalla de Máximo Nivel Advanced<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1002-05-nivel-advanced.png" width="800px" alt="CP-1002-05 - Interfaz con medalla ADVANCED"></a><br>Captura de pantalla de la barra de usuario mostrando la insignia final de ADVANCED activa en la UI. |
+| Medalla de Máximo Nivel Advanced<br><a href="#--------"><img src="uploads/CP-1002-05-nivel-advanced.png" width="800px" alt="CP-1002-05 - Interfaz con medalla ADVANCED"></a><br>Captura de pantalla de la barra de usuario mostrando la insignia final de ADVANCED activa en la UI. |
 
 ---
 
@@ -147,7 +147,7 @@
 
 | Evidencia |
 | :-- |
-| **Redirección Forzada por Falta de Sesión**<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1003-01-redireccion-login.png" width="800px" alt="CP-1003-01 - Redirección forzada a Landing Page"></a><br>Captura de la pantalla pública tras el intento de acceso directo sin un token de sesión activo.<br><br>**Pantalla de Autenticación Requerida**<br><a href="#--------"><img src="uploads/MOD-01-ejecucion-autenticacion-perfil/CP-1003-01-login1.png" width="800px" alt="CP-1003-01 - Formulario de login requerido"></a><br>Detalle del modal o vista de inicio de sesión que se le presenta al usuario para recuperar el acceso. |
+| **Redirección Forzada por Falta de Sesión**<br><a href="#--------"><img src="uploads/CP-1003-01-redireccion-login.png" width="800px" alt="CP-1003-01 - Redirección forzada a Landing Page"></a><br>Captura de la pantalla pública tras el intento de acceso directo sin un token de sesión activo.<br><br>**Pantalla de Autenticación Requerida**<br><a href="#--------"><img src="uploads/CP-1003-01-login1.png" width="800px" alt="CP-1003-01 - Formulario de login requerido"></a><br>Detalle del modal o vista de inicio de sesión que se le presenta al usuario para recuperar el acceso. |
 
 
 

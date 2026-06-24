@@ -14,7 +14,7 @@
 
 | Evidencia |
 | :-- |
-| Notificación de éxito y redirección<br><a href="#--------"><img src="uploads/MOD-06-gobernanza-organizaciones-equipos/CP-6001-01-toast-success.png" width="800px" alt="CP-6001-01 - Toast de creación exitosa de equipo"></a><br>Captura de la pantalla confirmando la creación y visualización del detalle del equipo. |
+| Notificación de éxito y redirección<br><a href="#--------"><img src="uploads/CP-6001-01-toast-success.png" width="800px" alt="CP-6001-01 - Toast de creación exitosa de equipo"></a><br>Captura de la pantalla confirmando la creación y visualización del detalle del equipo. |
 
 ---
 
@@ -30,7 +30,7 @@
 
 | Evidencia |
 | :-- |
-| Asignación automática de rol Manager<br><a href="#--------"><img src="uploads/MOD-06-gobernanza-organizaciones-equipos/CP-6001-02-team-manager-role.png" width="800px" alt="CP-6001-02 - Creador listado como Manager del equipo"></a><br>Visualización de la tabla de miembros donde el Gestor de Organización figura como administrador del equipo. |
+| Asignación automática de rol Manager<br><a href="#--------"><img src="uploads/CP-6001-02-team-manager-role.png" width="800px" alt="CP-6001-02 - Creador listado como Manager del equipo"></a><br>Visualización de la tabla de miembros donde el Gestor de Organización figura como administrador del equipo. |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Evidencia |
 | :-- |
-| Validación de formulario en UI<br><a href="#--------"><img src="uploads/MOD-06-gobernanza-organizaciones-equipos/CP-6001-03-boton-disabled.png" width="800px" alt="CP-6001-03 - Botón de creación deshabilitado por campo vacío"></a><br>Captura del formulario mostrando el campo de nombre vacío y el botón de acción inactivado. |
+| Validación de formulario en UI<br><a href="#--------"><img src="uploads/CP-6001-03-boton-disabled.png" width="800px" alt="CP-6001-03 - Botón de creación deshabilitado por campo vacío"></a><br>Captura del formulario mostrando el campo de nombre vacío y el botón de acción inactivado. |
 
 ---
 
@@ -62,7 +62,7 @@
 
 | Evidencia |
 | :-- |
-| Ausencia de botón de creación en UI<br><a href="#--------"><img src="uploads/MOD-06-gobernanza-organizaciones-equipos/CP-6001-04-ui-sin-boton.png" width="800px" alt="CP-6001-04 - UI de equipos para usuario Mapper"></a><br>Dashboard de equipos visualizado por usuario base, sin controles administrativos. |
+| Ausencia de botón de creación en UI<br><a href="#--------"><img src="uploads/CP-6001-04-ui-sin-boton.png" width="800px" alt="CP-6001-04 - UI de equipos para usuario Mapper"></a><br>Dashboard de equipos visualizado por usuario base, sin controles administrativos. |
 
 ---
 
@@ -78,4 +78,4 @@
 
 | Evidencia |
 | :-- |
-| Redirección por falta de sesión<br><a href="#--------"><img src="uploads/MOD-06-gobernanza-organizaciones-equipos/CP-6001-05-redirect-login.png" width="800px" alt="CP-6001-05 - Redirección a la pantalla de Login"></a><br>Barra de direcciones mostrando la ruta de login tras el intento de acceso a la vista de creación de equipos. |
+| Redirección por falta de sesión<br><a href="#--------"><img src="uploads/CP-6001-05-redirect-login.png" width="800px" alt="CP-6001-05 - Redirección a la pantalla de Login"></a><br>Barra de direcciones mostrando la ruta de login tras el intento de acceso a la vista de creación de equipos. |

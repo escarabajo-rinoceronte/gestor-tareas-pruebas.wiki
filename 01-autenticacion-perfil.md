@@ -7,7 +7,7 @@
 ## 1. Contexto del Módulo
 Este módulo gestiona el ciclo de vida de la identidad, sesión y experiencia del usuario en la plataforma. Es responsable de controlar el acceso seguro mediante OAuth 2.0 con OpenStreetMap, calcular y actualizar el nivel técnico del mapper (BEGINNER, INTERMEDIATE, ADVANCED) según sus métricas, restringir contribuciones mediante la aceptación obligatoria de licencias, y permitir la personalización de ajustes del perfil desde la interfaz.
 
-*Para consultar el detalle exhaustivo de los actores, restricciones y reglas de negocio, referirse al [Catálogo de Requerimientos Funcionales](/tests-docs/02-diseno-de-pruebas/funcionales/00-requerimientos-funcionales.md).*
+*Para consultar el detalle exhaustivo de los actores, restricciones y reglas de negocio, referirse al [Catálogo de Requerimientos Funcionales](uploads/00-requerimientos-funcionales.md).*
 
 ---
 

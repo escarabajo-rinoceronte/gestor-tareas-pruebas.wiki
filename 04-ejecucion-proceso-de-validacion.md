@@ -14,7 +14,7 @@
 
 | Evidencia |
 | :-- |
-| Tarea bloqueada por Validator<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-01-01.jpg" width="800px" alt="CP-4001-01 - Tarea en pantalla de validación"></a><br>Pantalla de control de calidad de la tarea exitosamente bloqueada. |
+| Tarea bloqueada por Validator<br><a href="#--------"><img src="uploads/cp-4001-01-01.jpg" width="800px" alt="CP-4001-01 - Tarea en pantalla de validación"></a><br>Pantalla de control de calidad de la tarea exitosamente bloqueada. |
 
 ---
 
@@ -30,7 +30,7 @@
 
 | Evidencia |
 | :-- |
-| Bloqueo a la auto-validación<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-02-01.jpg" width="800px" alt="CP-4001-02 - Error prevención de auto validación"></a><br>Mensaje del sistema impidiendo el flujo de validación. |
+| Bloqueo a la auto-validación<br><a href="#--------"><img src="uploads/cp-4001-02-01.jpg" width="800px" alt="CP-4001-02 - Error prevención de auto validación"></a><br>Mensaje del sistema impidiendo el flujo de validación. |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de validación ocultos<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-03-01.jpg" width="800px" alt="CP-4001-03 - Permisos insuficientes en panel"></a><br>Vista del panel del mapa sin botones de gestión de calidad para usuarios no aptos. |
+| Controles de validación ocultos<br><a href="#--------"><img src="uploads/cp-4001-03-01.jpg" width="800px" alt="CP-4001-03 - Permisos insuficientes en panel"></a><br>Vista del panel del mapa sin botones de gestión de calidad para usuarios no aptos. |
 
 ---
 
@@ -62,7 +62,7 @@
 
 | Evidencia |
 | :-- |
-| Bloqueo por lote concedido<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-04-01.jpg" width="800px" alt="CP-4001-04 - Bloqueo múltiple exitoso"></a><br>Mapa reflejando el conjunto de tareas seleccionadas bajo el color de revisión grupal. |
+| Bloqueo por lote concedido<br><a href="#--------"><img src="uploads/cp-4001-04-01.jpg" width="800px" alt="CP-4001-04 - Bloqueo múltiple exitoso"></a><br>Mapa reflejando el conjunto de tareas seleccionadas bajo el color de revisión grupal. |
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de lote mixto<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-05-01.jpg" width="800px" alt="CP-4001-05 - Advertencia de auto-validación masiva"></a><br>Modal del sistema rechazando el procesamiento por lote debido a la presencia de un elemento con autoría propia. |
+| Alerta de lote mixto<br><a href="#--------"><img src="uploads/cp-4001-05-01.jpg" width="800px" alt="CP-4001-05 - Advertencia de auto-validación masiva"></a><br>Modal del sistema rechazando el procesamiento por lote debido a la presencia de un elemento con autoría propia. |
 
 ---
 
@@ -94,7 +94,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de calidad deshabilitados<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-06-01.jpg" width="800px" alt="CP-4001-06 - Celda en estado no listo"></a><br>Panel de visualización del mapa showing los botones bloqueados para tareas que no están en estado MAPPED. |
+| Controles de calidad deshabilitados<br><a href="#--------"><img src="uploads/cp-4001-06-01.jpg" width="800px" alt="CP-4001-06 - Celda en estado no listo"></a><br>Panel de visualización del mapa showing los botones bloqueados para tareas que no están en estado MAPPED. |
 
 ---
 
@@ -110,7 +110,7 @@
 
 | Evidencia |
 | :-- |
-| Control restrictivo por concurrencia y opción alternativa activa<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-07-01.jpg" width="800px" alt="CP-4001-07 - Tarea bloqueada en concurrencia sin opciones individuales"></a><br>Vista de la cuadrícula con el estado "Bloqueada" visible &nbsp;y el panel lateral redirigiendo el flujo exclusivamente mediante el botón "Validar otra tarea". |
+| Control restrictivo por concurrencia y opción alternativa activa<br><a href="#--------"><img src="uploads/cp-4001-07-01.jpg" width="800px" alt="CP-4001-07 - Tarea bloqueada en concurrencia sin opciones individuales"></a><br>Vista de la cuadrícula con el estado "Bloqueada" visible &nbsp;y el panel lateral redirigiendo el flujo exclusivamente mediante el botón "Validar otra tarea". |
 
 ---
 
@@ -126,7 +126,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de revisión omitidos en tarea terminada y opción alternativa activa<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-08-01.jpg" width="800px" alt="CP-4001-08 - Tarea validada sin opción de re-bloqueo"></a><br>Tarea #2 seleccionada en estado `VALIDATED` , constatando la ausencia de controles individuales y la presencia del botón "Validar otra tarea". |
+| Controles de revisión omitidos en tarea terminada y opción alternativa activa<br><a href="#--------"><img src="uploads/cp-4001-08-01.jpg" width="800px" alt="CP-4001-08 - Tarea validada sin opción de re-bloqueo"></a><br>Tarea #2 seleccionada en estado `VALIDATED` , constatando la ausencia de controles individuales y la presencia del botón "Validar otra tarea". |
 
 ---
 
@@ -142,7 +142,7 @@
 
 | Evidencia |
 | :-- |
-| Restricción de re-validación prematura y botón de mapeo activo<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-09-01.jpg" width="800px" alt="CP-4001-09 - Tarea invalidada en espera de corrección"></a><br>Tarea #3 en estado `INVALIDATED` &nbsp;("Necesita más mapeo"), constatando que el sistema redirige el flujo mediante el botón "Mapear tarea seleccionada". |
+| Restricción de re-validación prematura y botón de mapeo activo<br><a href="#--------"><img src="uploads/cp-4001-09-01.jpg" width="800px" alt="CP-4001-09 - Tarea invalidada en espera de corrección"></a><br>Tarea #3 en estado `INVALIDATED` &nbsp;("Necesita más mapeo"), constatando que el sistema redirige el flujo mediante el botón "Mapear tarea seleccionada". |
 
 ---
 
@@ -158,7 +158,7 @@
 
 | Evidencia |
 | :-- |
-| Registro de Autoría del Mapeo Original<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-10-01.jpg" width="800px" alt="CP-4001-10 - Registro de mapeo por el mismo usuario"></a><br>Cronología de eventos del sistema que constata que la tarea fue trabajada y guardada inicialmente en la fase de mapeo por el usuario actual con privilegios de administrador.<br><br>Confirmación de Bloqueo para Validación Concedido<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4001-10-02.jpg" width="800px" alt="CP-4001-10 - Estado de la tarea cambiado a LOCKED_FOR_VALIDATION"></a><br>Panel principal donde se verifica que el sistema permitió saltar la restricción al usuario, asignándole la tarea de su propia autoría y cambiando su estado a bloqueada para validación con los controles de edición activos. |
+| Registro de Autoría del Mapeo Original<br><a href="#--------"><img src="uploads/cp-4001-10-01.jpg" width="800px" alt="CP-4001-10 - Registro de mapeo por el mismo usuario"></a><br>Cronología de eventos del sistema que constata que la tarea fue trabajada y guardada inicialmente en la fase de mapeo por el usuario actual con privilegios de administrador.<br><br>Confirmación de Bloqueo para Validación Concedido<br><a href="#--------"><img src="uploads/cp-4001-10-02.jpg" width="800px" alt="CP-4001-10 - Estado de la tarea cambiado a LOCKED_FOR_VALIDATION"></a><br>Panel principal donde se verifica que el sistema permitió saltar la restricción al usuario, asignándole la tarea de su propia autoría y cambiando su estado a bloqueada para validación con los controles de edición activos. |
 
 ---
 
@@ -176,7 +176,7 @@
 
 | Evidencia |
 | :-- |
-| Confirmación y estado Validated<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-01-01.jpg" width="800px" alt="CP-4002-01 - Tarea válida"></a><br>Pantalla del proyecto con la tarea ya figurando como validada exitosamente. |
+| Confirmación y estado Validated<br><a href="#--------"><img src="uploads/cp-4002-01-01.jpg" width="800px" alt="CP-4002-01 - Tarea válida"></a><br>Pantalla del proyecto con la tarea ya figurando como validada exitosamente. |
 
 ---
 
@@ -192,7 +192,7 @@
 
 | Evidencia |
 | :-- |
-| Interfaz de rechazo y edición de comentario<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-02-01.jpg" width="800px" alt="CP-4002-02 - Formulario de rechazo"></a><br>Vista del panel lateral con la opción "More work is required" seleccionada y el texto de corrección redactado.<br><br>Confirmación de Invalidación e Historial<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-02-02.jpg" width="800px" alt="CP-4002-02 - Tarea rechazada en historial"></a><br>Vista del modal central con la Tarea #5 en estado amarillo y la retroalimentación guardada en la cronología. |
+| Interfaz de rechazo y edición de comentario<br><a href="#--------"><img src="uploads/cp-4002-02-01.jpg" width="800px" alt="CP-4002-02 - Formulario de rechazo"></a><br>Vista del panel lateral con la opción "More work is required" seleccionada y el texto de corrección redactado.<br><br>Confirmación de Invalidación e Historial<br><a href="#--------"><img src="uploads/cp-4002-02-02.jpg" width="800px" alt="CP-4002-02 - Tarea rechazada en historial"></a><br>Vista del modal central con la Tarea #5 en estado amarillo y la retroalimentación guardada en la cronología. |
 
 ---
 
@@ -208,7 +208,7 @@
 
 | Evidencia |
 | :-- |
-| Envío de invalidación con campo de texto vacío<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-03-01.jpg" width="800px" alt="CP-4002-03 - Formulario enviado sin texto"></a><br>Vista del panel lateral con la opción "More work is required" seleccionada y el cuadro de edición "Leave a comment..." totalmente vacío al momento de remitir la acción.<br><br>Persistencia de la tarea invalidada sin comentarios<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-03-02.jpg" width="800px" alt="CP-4002-03 - Estado guardado sin historial de texto"></a><br>Vista del modal central de la Tarea #4 en amarillo, confirmando la ausencia de registros con el mensaje informativo "No comments have been made on the task yet". |
+| Envío de invalidación con campo de texto vacío<br><a href="#--------"><img src="uploads/cp-4002-03-01.jpg" width="800px" alt="CP-4002-03 - Formulario enviado sin texto"></a><br>Vista del panel lateral con la opción "More work is required" seleccionada y el cuadro de edición "Leave a comment..." totalmente vacío al momento de remitir la acción.<br><br>Persistencia de la tarea invalidada sin comentarios<br><a href="#--------"><img src="uploads/cp-4002-03-02.jpg" width="800px" alt="CP-4002-03 - Estado guardado sin historial de texto"></a><br>Vista del modal central de la Tarea #4 en amarillo, confirmando la ausencia de registros con el mensaje informativo "No comments have been made on the task yet". |
 
 ---
 
@@ -224,7 +224,7 @@
 
 | Evidencia |
 | :-- |
-| Selección y asignación de estados en el lote<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-04-01.jpg" width="800px" alt="CP-4002-04 - Configuración de lote mixto"></a><br>Vista del panel lateral de edición múltiple con las tareas #6 y #8 marcadas como aprobadas ("Task well mapped") y la tarea #7 marcada para corrección ("More work is required").<br><br>Actualización e impacto en la cuadrícula general<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-04-02.jpg" width="800px" alt="CP-4002-04 - Resultados en mapa e historial"></a><br>Vista de la lista de tareas y el mapa general reflejando las tareas #6 y #8 con el estado definitivo "Terminada" (color verde) y la tarea #7 con el estado "Necesita más mapeo" (color amarillo). |
+| Selección y asignación de estados en el lote<br><a href="#--------"><img src="uploads/cp-4002-04-01.jpg" width="800px" alt="CP-4002-04 - Configuración de lote mixto"></a><br>Vista del panel lateral de edición múltiple con las tareas #6 y #8 marcadas como aprobadas ("Task well mapped") y la tarea #7 marcada para corrección ("More work is required").<br><br>Actualización e impacto en la cuadrícula general<br><a href="#--------"><img src="uploads/cp-4002-04-02.jpg" width="800px" alt="CP-4002-04 - Resultados en mapa e historial"></a><br>Vista de la lista de tareas y el mapa general reflejando las tareas #6 y #8 con el estado definitivo "Terminada" (color verde) y la tarea #7 con el estado "Necesita más mapeo" (color amarillo). |
 
 ---
 
@@ -240,7 +240,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de expiración de asignación por timeout<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-05-01.jpg" width="800px" alt="CP-4002-05 - Error por timeout de validación"></a><br>Vista del cuadro de diálogo emergente con el mensaje "Your session has expired" sobre la Tarea #9, ofreciendo las alternativas para cerrar la advertencia o volver a bloquear el elemento con "Relock task".<br><br>Retorno de la tarea al estado anterior en el panel general<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-05-02.jpg" width="800px" alt="CP-4002-05 - Retorno de estado"></a><br>Vista de la lista de tareas y la cuadrícula del mapa general donde la Tarea #9 se ha liberado y figura nuevamente bajo el estado "Lista para validar" con su respectivo color celeste. |
+| Alerta de expiración de asignación por timeout<br><a href="#--------"><img src="uploads/cp-4002-05-01.jpg" width="800px" alt="CP-4002-05 - Error por timeout de validación"></a><br>Vista del cuadro de diálogo emergente con el mensaje "Your session has expired" sobre la Tarea #9, ofreciendo las alternativas para cerrar la advertencia o volver a bloquear el elemento con "Relock task".<br><br>Retorno de la tarea al estado anterior en el panel general<br><a href="#--------"><img src="uploads/cp-4002-05-02.jpg" width="800px" alt="CP-4002-05 - Retorno de estado"></a><br>Vista de la lista de tareas y la cuadrícula del mapa general donde la Tarea #9 se ha liberado y figura nuevamente bajo el estado "Lista para validar" con su respectivo color celeste. |
 
 ---
 
@@ -256,7 +256,7 @@
 
 | Evidencia |
 | :-- |
-|Selección de Tareas en Bloque<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-06-01.jpg" width="800px" alt="CP-4002-06 - Selección múltiple de tareas para validar"></a><br>Panel de control del proyecto que muestra múltiples elementos en estado de lista para validar seleccionados en paralelo, habilitando el botón unificado para procesar el lote completo.<br><br>Resultado de validación múltiple <br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-06-02.jpg" width="800px" alt="CP-4002-06 - Tareas actualizadas a Terminada en lote"></a><br>Vista del listado y el mapa general donde se constata que las tareas del lote cambiaron simultáneamente al estado definitivo de terminadas (`VALITED`)|
+|Selección de Tareas en Bloque<br><a href="#--------"><img src="uploads/cp-4002-06-01.jpg" width="800px" alt="CP-4002-06 - Selección múltiple de tareas para validar"></a><br>Panel de control del proyecto que muestra múltiples elementos en estado de lista para validar seleccionados en paralelo, habilitando el botón unificado para procesar el lote completo.<br><br>Resultado de validación múltiple <br><a href="#--------"><img src="uploads/cp-4002-06-02.jpg" width="800px" alt="CP-4002-06 - Tareas actualizadas a Terminada en lote"></a><br>Vista del listado y el mapa general donde se constata que las tareas del lote cambiaron simultáneamente al estado definitivo de terminadas (`VALITED`)|
 
 ---
 
@@ -272,7 +272,7 @@
 
 | Evidencia |
 | :-- |
-|Selección de Múltiples Elementos en Lista<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-07-01.jpg" width="800px" alt="CP-4002-07 - Selección múltiple para invalidar"></a><br>Interfaz del proyecto que muestra un conjunto de tareas en estado listo para validar seleccionadas al mismo tiempo, activando el botón en la barra inferior para procesar las tareas en lote.<br><br>Resultado de la Invalidación Masiva<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-07-02.jpg" width="800px" alt="CP-4002-07 - Lote cambiado a Necesita más mapeo"></a><br>Vista del listado lateral y de la cuadrícula geográfica donde se observa que los elementos seleccionados pasaron en conjunto al estado `INVALITED` correspondiente a la necesidad de más mapeo. |
+|Selección de Múltiples Elementos en Lista<br><a href="#--------"><img src="uploads/cp-4002-07-01.jpg" width="800px" alt="CP-4002-07 - Selección múltiple para invalidar"></a><br>Interfaz del proyecto que muestra un conjunto de tareas en estado listo para validar seleccionadas al mismo tiempo, activando el botón en la barra inferior para procesar las tareas en lote.<br><br>Resultado de la Invalidación Masiva<br><a href="#--------"><img src="uploads/cp-4002-07-02.jpg" width="800px" alt="CP-4002-07 - Lote cambiado a Necesita más mapeo"></a><br>Vista del listado lateral y de la cuadrícula geográfica donde se observa que los elementos seleccionados pasaron en conjunto al estado `INVALITED` correspondiente a la necesidad de más mapeo. |
 
 ---
 
@@ -288,7 +288,7 @@
 
 | Evidencia |
 | :-- |
-| Persistencia de caracteres especiales en historial<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-08-01.jpg" width="800px" alt="CP-4002-08 - Comentario con símbolos guardado"></a><br>Vista de la cronología de la tarea mostrando los símbolos técnicos legibles y procesados de manera íntegra. |
+| Persistencia de caracteres especiales en historial<br><a href="#--------"><img src="uploads/cp-4002-08-01.jpg" width="800px" alt="CP-4002-08 - Comentario con símbolos guardado"></a><br>Vista de la cronología de la tarea mostrando los símbolos técnicos legibles y procesados de manera íntegra. |
 
 ---
 
@@ -304,7 +304,7 @@
 
 | Evidencia |
 | :-- |
-|Registro Completo de Retroalimentación Extensa<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-09-01.jpg" width="800px" alt="CP-4002-09 - Comentario extenso asimilado en actividades"></a><br>Ventana emergente con el historial de actividades donde se visualiza el comentario extenso estructurado por puntos, mostrando una barra de desplazamiento activa que permite leer todo el reporte guardado sin cortes en el texto. |
+|Registro Completo de Retroalimentación Extensa<br><a href="#--------"><img src="uploads/cp-4002-09-01.jpg" width="800px" alt="CP-4002-09 - Comentario extenso asimilado en actividades"></a><br>Ventana emergente con el historial de actividades donde se visualiza el comentario extenso estructurado por puntos, mostrando una barra de desplazamiento activa que permite leer todo el reporte guardado sin cortes en el texto. |
 
 ---
 
@@ -320,7 +320,7 @@
 
 | Evidencia |
 | :-- |
-|Fallo en la Carga de Archivos Multimedia<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4002-10-01.jpg" width="800px" alt="CP-4002-10 - Error al subir la imagen en el formulario"></a><br>Interfaz del editor de tareas donde se observa el reporte técnico y, debajo del formulario, una alerta explícita en texto rojo con el mensaje "Error al subir la imagen", confirmando el fallo en el módulo de carga. |
+|Fallo en la Carga de Archivos Multimedia<br><a href="#--------"><img src="uploads/cp-4002-10-01.jpg" width="800px" alt="CP-4002-10 - Error al subir la imagen en el formulario"></a><br>Interfaz del editor de tareas donde se observa el reporte técnico y, debajo del formulario, una alerta explícita en texto rojo con el mensaje "Error al subir la imagen", confirmando el fallo en el módulo de carga. |
 
 ---
 
@@ -338,7 +338,7 @@
 
 | Evidencia |
 | :-- |
-| Solicitud de reversión desde el historial de actividades<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-01-01.jpg" width="800px" alt="CP-4003-01 - Solicitud de revalidación"></a><br>Vista del modal de la Tarea #8 con la opción para solicitar la revalidación tras haber sido marcada como validada en la cronología de eventos.<br><br>Confirmación del cambio de estado por Undo<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-01-02.jpg" width="800px" alt="CP-4003-01 - Confirmación de reversión de estado"></a><br>Vista del mensaje de advertencia flotante que solicita confirmar si se desea cambiar el estado del elemento de vuelta a "Lista para validar". |
+| Solicitud de reversión desde el historial de actividades<br><a href="#--------"><img src="uploads/cp-4003-01-01.jpg" width="800px" alt="CP-4003-01 - Solicitud de revalidación"></a><br>Vista del modal de la Tarea #8 con la opción para solicitar la revalidación tras haber sido marcada como validada en la cronología de eventos.<br><br>Confirmación del cambio de estado por Undo<br><a href="#--------"><img src="uploads/cp-4003-01-02.jpg" width="800px" alt="CP-4003-01 - Confirmación de reversión de estado"></a><br>Vista del mensaje de advertencia flotante que solicita confirmar si se desea cambiar el estado del elemento de vuelta a "Lista para validar". |
 
 ---
 
@@ -354,7 +354,7 @@
 
 | Evidencia |
 | :-- |
-|Restricción de Reversión en Tarea Invalidada<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-02-01.jpg" width="800px" alt="CP-4003-02 - Inexistencia de botón Undo en historial"></a><br>Ventana emergente con el historial de actividades donde queda registrado el estado de necesidad de más mapeo, constatando que la interfaz no despliega ningún control para revertir la transición mientras la celda en el mapa se mantiene en color amarillo. |
+|Restricción de Reversión en Tarea Invalidada<br><a href="#--------"><img src="uploads/cp-4003-02-01.jpg" width="800px" alt="CP-4003-02 - Inexistencia de botón Undo en historial"></a><br>Ventana emergente con el historial de actividades donde queda registrado el estado de necesidad de más mapeo, constatando que la interfaz no despliega ningún control para revertir la transición mientras la celda en el mapa se mantiene en color amarillo. |
 
 ---
 
@@ -370,7 +370,7 @@
 
 | Evidencia |
 | :-- |
-| Control de reversión habilitado para tareas de terceros<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-03-01.jpg" width="800px" alt="CP-4003-03 - Exposición de Undo en actividad ajena"></a><br>Vista del modal de la Tarea #2 donde se muestra activo y disponible el botón "Solicitar revalidación" en la parte superior derecha, confirmando el acceso correcto del Validator a elementos evaluados por otros usuarios. |
+| Control de reversión habilitado para tareas de terceros<br><a href="#--------"><img src="uploads/cp-4003-03-01.jpg" width="800px" alt="CP-4003-03 - Exposición de Undo en actividad ajena"></a><br>Vista del modal de la Tarea #2 donde se muestra activo y disponible el botón "Solicitar revalidación" en la parte superior derecha, confirmando el acceso correcto del Validator a elementos evaluados por otros usuarios. |
 
 ---
 
@@ -386,7 +386,7 @@
 
 | Evidencia |
 | :-- |
-| Estado inicial previo a la reversión consecutiva<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-04-01.jpg" width="800px" alt="CP-4003-04 - Estado inicial antes de deshacer"></a><br>Vista del modal de la Tarea #6 mostrando el flujo regular en el historial donde el elemento figura como validado recientemente.<br><br>Bloqueo del control tras el primer uso de deshacer<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-04-02.jpg" width="800px" alt="CP-4003-04 - Botón deshabilitado para segundo intento"></a><br>Vista de la actualización en el historial de actividades donde el estado regresa a mapeado and se inhabilita cualquier acción posterior para revertir consecutivamente. |
+| Estado inicial previo a la reversión consecutiva<br><a href="#--------"><img src="uploads/cp-4003-04-01.jpg" width="800px" alt="CP-4003-04 - Estado inicial antes de deshacer"></a><br>Vista del modal de la Tarea #6 mostrando el flujo regular en el historial donde el elemento figura como validado recientemente.<br><br>Bloqueo del control tras el primer uso de deshacer<br><a href="#--------"><img src="uploads/cp-4003-04-02.jpg" width="800px" alt="CP-4003-04 - Botón deshabilitado para segundo intento"></a><br>Vista de la actualización en el historial de actividades donde el estado regresa a mapeado and se inhabilita cualquier acción posterior para revertir consecutivamente. |
 
 ---
 
@@ -402,4 +402,4 @@
 
 | Evidencia |
 | :-- |
-|Cuadro de Confirmación de Reversión Desplegado<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-05-01.jpg" width="800px" alt="CP-4003-05 - Mensaje modal para confirmar deshacer estado"></a><br>Ventana emergente que consulta al usuario si desea continuar con la acción para cambiar el estado de la tarea seleccionada de vuelta a "Lista para validar".<br><br>Estado Original Sin Cambios<br><a href="#--------"><img src="uploads/MOD-04-validacion/cp-4003-05-02.jpg" width="800px" alt="CP-4003-05 - Estado de tarea se mantiene en terminada"></a><br>Vista del listado de tareas y la cuadrícula del mapa posterior a la interacción, donde se constata que la tarea bajo prueba retiene de forma intacta su estado VALITED, confirmando que la acción fue ignorada por el sistema y no se abrió ningún panel de edición o revalidación complementario.|
+|Cuadro de Confirmación de Reversión Desplegado<br><a href="#--------"><img src="uploads/cp-4003-05-01.jpg" width="800px" alt="CP-4003-05 - Mensaje modal para confirmar deshacer estado"></a><br>Ventana emergente que consulta al usuario si desea continuar con la acción para cambiar el estado de la tarea seleccionada de vuelta a "Lista para validar".<br><br>Estado Original Sin Cambios<br><a href="#--------"><img src="uploads/cp-4003-05-02.jpg" width="800px" alt="CP-4003-05 - Estado de tarea se mantiene en terminada"></a><br>Vista del listado de tareas y la cuadrícula del mapa posterior a la interacción, donde se constata que la tarea bajo prueba retiene de forma intacta su estado VALITED, confirmando que la acción fue ignorada por el sistema y no se abrió ningún panel de edición o revalidación complementario.|

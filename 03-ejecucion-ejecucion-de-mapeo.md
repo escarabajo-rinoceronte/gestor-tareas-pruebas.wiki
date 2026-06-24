@@ -14,8 +14,8 @@
 
 | Evidencia |
 | :-- |
-| Tarea bloqueada en la interfaz<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-01-tarea-bloqueada.png" width="800px" alt="CP-3001-01 - Tarea marcada como LOCKED_FOR_MAPPING"></a><br>Captura de la tarea bloqueada (candado) y que el usuario actual es el titular del bloqueo de la tarea debido a la opción `Reanudar Mapeo` y colo rojo del candado. |
-| Editor iD cargado correctamente<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-01-editor-id-cargado.png" width="800px" alt="CP-3001-01 - Iframe del editor iD desplegado"></a><br>Captura del mapa satelital renderizado dentro de los límites del Bounding Box (BBOX) de la tarea seleccionada. |
+| Tarea bloqueada en la interfaz<br><a href="#--------"><img src="uploads/CP-3001-01-tarea-bloqueada.png" width="800px" alt="CP-3001-01 - Tarea marcada como LOCKED_FOR_MAPPING"></a><br>Captura de la tarea bloqueada (candado) y que el usuario actual es el titular del bloqueo de la tarea debido a la opción `Reanudar Mapeo` y colo rojo del candado. |
+| Editor iD cargado correctamente<br><a href="#--------"><img src="uploads/CP-3001-01-editor-id-cargado.png" width="800px" alt="CP-3001-01 - Iframe del editor iD desplegado"></a><br>Captura del mapa satelital renderizado dentro de los límites del Bounding Box (BBOX) de la tarea seleccionada. |
 
 ---
 
@@ -31,7 +31,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de conexión fallida con JOSM<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-02-error-josm.png" width="800px" alt="CP-3001-02 - Modal de error JOSM is not running"></a><br>Notificación de la plataforma alertando al usuario que debe iniciar el software JOSM. |
+| Alerta de conexión fallida con JOSM<br><a href="#--------"><img src="uploads/CP-3001-02-error-josm.png" width="800px" alt="CP-3001-02 - Modal de error JOSM is not running"></a><br>Notificación de la plataforma alertando al usuario que debe iniciar el software JOSM. |
 
 ---
 
@@ -47,7 +47,7 @@
 
 | Evidencia |
 | :-- |
-| Modal de Aceptación de Licencia<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-03-modal-licencia.png" width="800px" alt="CP-3001-03 - Modal de requerimiento de licencia"></a><br>Visualización del texto legal requerido. Pero no se evidencia bloqueo del boton Contribución |
+| Modal de Aceptación de Licencia<br><a href="#--------"><img src="uploads/CP-3001-03-modal-licencia.png" width="800px" alt="CP-3001-03 - Modal de requerimiento de licencia"></a><br>Visualización del texto legal requerido. Pero no se evidencia bloqueo del boton Contribución |
 
 ---
 
@@ -63,7 +63,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de Tareas Concurrentes<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-04-limite-concurrencia.png" width="800px" alt="CP-3001-04 - Modal UserAlreadyHasTaskLocked"></a><br>Mensaje del frontend indicando que se debe finalizar la tarea actual antes de solicitar una nueva. |
+| Alerta de Tareas Concurrentes<br><a href="#--------"><img src="uploads/CP-3001-04-limite-concurrencia.png" width="800px" alt="CP-3001-04 - Modal UserAlreadyHasTaskLocked"></a><br>Mensaje del frontend indicando que se debe finalizar la tarea actual antes de solicitar una nueva. |
 
 ---
 
@@ -79,7 +79,7 @@
 
 | Evidencia |
 | :-- |
-| Estado de botón según selección de tarea<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-05-boton-deshabilitado.png" width="800px" alt="CP-3001-05 - Botón de mapeo ausente en tarea Mapped"></a><br>Visualización de la barra lateral sin opción de mapeo para la tarea completada. |
+| Estado de botón según selección de tarea<br><a href="#--------"><img src="uploads/CP-3001-05-boton-deshabilitado.png" width="800px" alt="CP-3001-05 - Botón de mapeo ausente en tarea Mapped"></a><br>Visualización de la barra lateral sin opción de mapeo para la tarea completada. |
 
 ---
 
@@ -95,7 +95,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de restricción por Nivel<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-06-error-nivel.png" width="800px" alt="CP-3001-06 - Mensaje UserPermissionError"></a><br>Notificación advirtiendo que solo usuarios de nivel Avanzado pueden contribuir. |
+| Alerta de restricción por Nivel<br><a href="#--------"><img src="uploads/CP-3001-06-error-nivel.png" width="800px" alt="CP-3001-06 - Mensaje UserPermissionError"></a><br>Notificación advirtiendo que solo usuarios de nivel Avanzado pueden contribuir. |
 
 ---
 
@@ -111,7 +111,7 @@
 
 | Evidencia |
 | :-- |
-| Selección de Editor web por Defecto<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3001-07-fallback-editor.png" width="800px" alt="CP-3001-07 - Inicialización de iD como fallback"></a><br>Selección del entorno web por defecto tras omitir explícitamente la selección de editor en la configuración. |
+| Selección de Editor web por Defecto<br><a href="#--------"><img src="uploads/CP-3001-07-fallback-editor.png" width="800px" alt="CP-3001-07 - Inicialización de iD como fallback"></a><br>Selección del entorno web por defecto tras omitir explícitamente la selección de editor en la configuración. |
 
 ## 2. ESC-3002 Liberación y Envío de Tarea de Mapeo (Submit)
 
@@ -127,8 +127,8 @@
 
 | Evidencia |
 | :-- |
-| Confirmación de estado Mapped<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-01-tarea-mapped.png" width="800px" alt="CP-3002-01 - Interfaz mostrando estado Mapped y botón Submit"></a><br>Captura del panel lateral durante la selección de la opción "Yes" para finalizar la tarea. |
-| Actualización del historial de la tarea<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-01-historial.png" width="800px" alt="CP-3002-01 - Registro de la acción en TaskHistory"></a><br>Vista del historial comprobando la transición de estado registrada en la base de datos. |
+| Confirmación de estado Mapped<br><a href="#--------"><img src="uploads/CP-3002-01-tarea-mapped.png" width="800px" alt="CP-3002-01 - Interfaz mostrando estado Mapped y botón Submit"></a><br>Captura del panel lateral durante la selección de la opción "Yes" para finalizar la tarea. |
+| Actualización del historial de la tarea<br><a href="#--------"><img src="uploads/CP-3002-01-historial.png" width="800px" alt="CP-3002-01 - Registro de la acción en TaskHistory"></a><br>Vista del historial comprobando la transición de estado registrada en la base de datos. |
 
 ---
 
@@ -144,7 +144,7 @@
 
 | Evidencia |
 | :-- |
-| Liberación de tarea a estado Ready<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-02-tarea-ready.png" width="800px" alt="CP-3002-02 - Selección de la opción No"></a><br>Luego de seleccionar NO, la tarea queda disponible para ser mapeada por cualquier colaborador |
+| Liberación de tarea a estado Ready<br><a href="#--------"><img src="uploads/CP-3002-02-tarea-ready.png" width="800px" alt="CP-3002-02 - Selección de la opción No"></a><br>Luego de seleccionar NO, la tarea queda disponible para ser mapeada por cualquier colaborador |
 
 ---
 
@@ -160,7 +160,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de submit ocultos (Tarea Ready)<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-03-no-submit-ready.png" width="800px" alt="CP-3002-03 - Interfaz sin opciones de Submit en READY"></a><br>No se expone opciones de transición de finalización, solo el boton para iniciar el mapeo |
+| Controles de submit ocultos (Tarea Ready)<br><a href="#--------"><img src="uploads/CP-3002-03-no-submit-ready.png" width="800px" alt="CP-3002-03 - Interfaz sin opciones de Submit en READY"></a><br>No se expone opciones de transición de finalización, solo el boton para iniciar el mapeo |
 
 ---
 
@@ -176,7 +176,7 @@
 
 | Evidencia |
 | :-- |
-| Bloqueo visual por pertenencia ajena<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-04-locked-by-other.png" width="800px" alt="CP-3002-04 - Tarea ajena bloqueada en UI"></a><br>Panel lateral notificando la titularidad del bloqueo y suprimiendo controles de mapeo o envío. |
+| Bloqueo visual por pertenencia ajena<br><a href="#--------"><img src="uploads/CP-3002-04-locked-by-other.png" width="800px" alt="CP-3002-04 - Tarea ajena bloqueada en UI"></a><br>Panel lateral notificando la titularidad del bloqueo y suprimiendo controles de mapeo o envío. |
 
 ---
 
@@ -192,7 +192,7 @@
 
 | Evidencia |
 | :-- |
-| Ocultamiento de controles post-mapeo<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3002-05-mapped-task.png" width="800px" alt="CP-3002-05 - Ausencia de controles Submit en tarea Mapped"></a><br>Visualización del estado de una tarea lista para validar, evidenciando el respeto de las transiciones de estado en la interfaz. |
+| Ocultamiento de controles post-mapeo<br><a href="#--------"><img src="uploads/CP-3002-05-mapped-task.png" width="800px" alt="CP-3002-05 - Ausencia de controles Submit en tarea Mapped"></a><br>Visualización del estado de una tarea lista para validar, evidenciando el respeto de las transiciones de estado en la interfaz. |
 
 
 ## 3. ESC-3003 División de Tarea de Mapeo (Split Task)
@@ -209,7 +209,7 @@
 
 | Evidencia |
 | :-- |
-| División de tarea completada (Zoom 17)<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3003-01-split-success.png" width="800px" alt="CP-3003-01 - Grilla de tarea dividida en 4"></a><br>Visualización del mapa donde se aprecia el fraccionamiento de la tarea original en sub-tareas manejables. Al lado derecho se observa las 4 tareas recientes disponibles para mapear |
+| División de tarea completada (Zoom 17)<br><a href="#--------"><img src="uploads/CP-3003-01-split-success.png" width="800px" alt="CP-3003-01 - Grilla de tarea dividida en 4"></a><br>Visualización del mapa donde se aprecia el fraccionamiento de la tarea original en sub-tareas manejables. Al lado derecho se observa las 4 tareas recientes disponibles para mapear |
 
 ---
 
@@ -225,7 +225,7 @@
 
 | Evidencia |
 | :-- |
-| Alerta de restricción por zoom máximo<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3003-02-split-error-zoom.png" width="800px" alt="CP-3003-02 - Toast error de tarea muy pequeña"></a><br>Captura de pantalla de la notificación del sistema advirtiendo la imposibilidad técnica de subdividir a esa escala. |
+| Alerta de restricción por zoom máximo<br><a href="#--------"><img src="uploads/CP-3003-02-split-error-zoom.png" width="800px" alt="CP-3003-02 - Toast error de tarea muy pequeña"></a><br>Captura de pantalla de la notificación del sistema advirtiendo la imposibilidad técnica de subdividir a esa escala. |
 
 ---
 
@@ -241,7 +241,7 @@
 
 | Evidencia |
 | :-- |
-| Opción de Split oculta en tarea libre<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3003-03-no-split-ready.png" width="800px" alt="CP-3003-03 - Panel sin botón de split en estado Ready"></a><br>Panel lateral evidenciando la adaptación de los controles funcionales según el estado previo de la tarea. |
+| Opción de Split oculta en tarea libre<br><a href="#--------"><img src="uploads/CP-3003-03-no-split-ready.png" width="800px" alt="CP-3003-03 - Panel sin botón de split en estado Ready"></a><br>Panel lateral evidenciando la adaptación de los controles funcionales según el estado previo de la tarea. |
 
 ---
 
@@ -257,7 +257,7 @@
 
 | Evidencia |
 | :-- |
-| Opción de Split oculta en tarea ajena<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3003-04-no-split-other-user.png" width="800px" alt="CP-3003-04 - Ausencia de controles en tarea bloqueada por tercero"></a><br>Vista de protección de autoría, confirmando que la división cartográfica exige propiedad activa del bloqueo. |
+| Opción de Split oculta en tarea ajena<br><a href="#--------"><img src="uploads/CP-3003-04-no-split-other-user.png" width="800px" alt="CP-3003-04 - Ausencia de controles en tarea bloqueada por tercero"></a><br>Vista de protección de autoría, confirmando que la división cartográfica exige propiedad activa del bloqueo. |
 
 
 ## 4. ESC-3004 Expiración y Extensión de Bloqueo de Tarea (Auto-unlock / Extend)
@@ -274,7 +274,7 @@
 
 | Evidencia |
 | :-- |
-| Tarea activa antes del límite temporal<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3004-01-bloqueo-activo.png" width="800px" alt="CP-3004-01 - Tarea en mapeo cercana a expirar"></a><br>Registro del temporizador interno (o log de la base de datos) demostrando que el bloqueo se respeta dentro del umbral válido. |
+| Tarea activa antes del límite temporal<br><a href="#--------"><img src="uploads/CP-3004-01-bloqueo-activo.png" width="800px" alt="CP-3004-01 - Tarea en mapeo cercana a expirar"></a><br>Registro del temporizador interno (o log de la base de datos) demostrando que el bloqueo se respeta dentro del umbral válido. |
 
 ---
 
@@ -290,7 +290,7 @@
 
 | Evidencia |
 | :-- |
-| Liberación automática por expiración<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3004-02-auto-unlock.png" width="800px" alt="CP-3004-02 - Transición a READY por sistema"></a><br>Historial de la tarea reflejando la acción automatizada de liberación por exceso de tiempo de edición. |
+| Liberación automática por expiración<br><a href="#--------"><img src="uploads/CP-3004-02-auto-unlock.png" width="800px" alt="CP-3004-02 - Transición a READY por sistema"></a><br>Historial de la tarea reflejando la acción automatizada de liberación por exceso de tiempo de edición. |
 
 ---
 
@@ -306,7 +306,7 @@
 
 | Evidencia |
 | :-- |
-| Reinicio de temporizador post-extensión<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3004-03-extend-success.png" width="800px" alt="CP-3004-03 - Notificación de sesión extendida"></a><br>Captura del temporizador restablecido en el panel de mapeo tras la interacción exitosa con la UI. |
+| Reinicio de temporizador post-extensión<br><a href="#--------"><img src="uploads/CP-3004-03-extend-success.png" width="800px" alt="CP-3004-03 - Notificación de sesión extendida"></a><br>Captura del temporizador restablecido en el panel de mapeo tras la interacción exitosa con la UI. |
 
 ---
 
@@ -322,7 +322,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de extensión ocultos (Tarea Libre)<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3004-04-no-extend-ready.png" width="800px" alt="CP-3004-04 - UI sin timer en tarea Ready"></a><br>Demostración de que la funcionalidad de extensión es dependiente del estado actual de bloqueo en la interfaz. |
+| Controles de extensión ocultos (Tarea Libre)<br><a href="#--------"><img src="uploads/CP-3004-04-no-extend-ready.png" width="800px" alt="CP-3004-04 - UI sin timer en tarea Ready"></a><br>Demostración de que la funcionalidad de extensión es dependiente del estado actual de bloqueo en la interfaz. |
 
 ---
 
@@ -338,7 +338,7 @@
 
 | Evidencia |
 | :-- |
-| Controles de extensión ocultos (Tarea Ajena)<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3004-05-no-extend-other.png" width="800px" alt="CP-3004-05 - Tarea de tercero sin controles de tiempo"></a><br>Panel lateral resguardando la seguridad de las sesiones concurrentes, denegando el acceso a controles de extensión a los no titulares. |
+| Controles de extensión ocultos (Tarea Ajena)<br><a href="#--------"><img src="uploads/CP-3004-05-no-extend-other.png" width="800px" alt="CP-3004-05 - Tarea de tercero sin controles de tiempo"></a><br>Panel lateral resguardando la seguridad de las sesiones concurrentes, denegando el acceso a controles de extensión a los no titulares. |
 
 
 ## 5. ESC-3005 Interacción Cartográfica y Visualización de Trazabilidad (Historial)
@@ -355,7 +355,7 @@
 
 | Evidencia |
 | :-- |
-| Filtro de Actividades Aplicado<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3005-01-filtro-actividades.png" width="800px" alt="CP-3005-01 - Renderizado del historial mostrando solo transiciones de estado"></a><br>Visualización del panel derecho de la plataforma con el radio button "Actividades" seleccionado y el *feed* de eventos correspondiente. |
+| Filtro de Actividades Aplicado<br><a href="#--------"><img src="uploads/CP-3005-01-filtro-actividades.png" width="800px" alt="CP-3005-01 - Renderizado del historial mostrando solo transiciones de estado"></a><br>Visualización del panel derecho de la plataforma con el radio button "Actividades" seleccionado y el *feed* de eventos correspondiente. |
 
 ---
 
@@ -371,7 +371,7 @@
 
 | Evidencia |
 | :-- |
-| Filtro de Comentarios Aplicado<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3005-02-filtro-comentarios.png" width="800px" alt="CP-3005-02 - Renderizado del historial mostrando solo texto de usuarios"></a><br>Panel de historial confirmando la discriminación funcional de datos en la interfaz. |
+| Filtro de Comentarios Aplicado<br><a href="#--------"><img src="uploads/CP-3005-02-filtro-comentarios.png" width="800px" alt="CP-3005-02 - Renderizado del historial mostrando solo texto de usuarios"></a><br>Panel de historial confirmando la discriminación funcional de datos en la interfaz. |
 
 ---
 
@@ -387,7 +387,7 @@
 
 | Evidencia |
 | :-- |
-| Selección de Geometría Válida<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3005-03-seleccion-elemento.png" width="800px" alt="CP-3005-03 - Panel izquierdo detallando etiquetas del elemento"></a><br>Captura evidenciando la lectura de metadatos (`type=multipolygon`) al seleccionar un elemento en el lienzo principal. |
+| Selección de Geometría Válida<br><a href="#--------"><img src="uploads/CP-3005-03-seleccion-elemento.png" width="800px" alt="CP-3005-03 - Panel izquierdo detallando etiquetas del elemento"></a><br>Captura evidenciando la lectura de metadatos (`type=multipolygon`) al seleccionar un elemento en el lienzo principal. |
 
 ---
 ### 5.4. Ejecución de CP-3005-04
@@ -403,4 +403,4 @@
 
 | Evidencia |
 | :-- |
-| Renderizado de máscara y advertencia visual<br><a href="#--------"><img src="uploads/MOD-03-ejecucion-mapeado/CP-3005-04-guia-visual-permitida.png" width="800px" alt="CP-3005-04 - Creación de nodo en zona ensombrecida con advertencia"></a><br>Lienzo del editor mostrando un nodo recién creado en el exterior de los límites de la tarea, en coexistencia con el sombreado preventivo inyectado por el Tasking Manager. |
+| Renderizado de máscara y advertencia visual<br><a href="#--------"><img src="uploads/CP-3005-04-guia-visual-permitida.png" width="800px" alt="CP-3005-04 - Creación de nodo en zona ensombrecida con advertencia"></a><br>Lienzo del editor mostrando un nodo recién creado en el exterior de los límites de la tarea, en coexistencia con el sombreado preventivo inyectado por el Tasking Manager. |

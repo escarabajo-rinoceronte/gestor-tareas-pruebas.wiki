@@ -15,7 +15,7 @@
 #### Evidencia CP-MOD7-001 — Área de comentarios de la tarea
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-001-01-area-comentarios-tarea.png" alt="CP-MOD7-001 - Área de comentarios de la tarea" width="300">
+  <img src="uploads/CP-MOD7-001-01-area-comentarios-tarea.png" alt="CP-MOD7-001 - Área de comentarios de la tarea" width="300">
 </p>
 
 Se observa la pantalla de la tarea donde el sistema permite registrar comentarios asociados al trabajo realizado sobre dicha tarea.
@@ -23,7 +23,7 @@ Se observa la pantalla de la tarea donde el sistema permite registrar comentario
 #### Evidencia CP-MOD7-001 — Comentario ingresado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-001-02-comentario-ingresado.png" alt="CP-MOD7-001 - Comentario ingresado" width="300">
+  <img src="uploads/CP-MOD7-001-02-comentario-ingresado.png" alt="CP-MOD7-001 - Comentario ingresado" width="300">
 </p>
 
 Se observa que el usuario ingresó un comentario válido en el campo correspondiente antes de enviarlo.
@@ -31,7 +31,7 @@ Se observa que el usuario ingresó un comentario válido en el campo correspondi
 #### Evidencia CP-MOD7-001 — Comentario registrado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-001-03-comentario-registrado.png" alt="CP-MOD7-001 - Comentario registrado correctamente" width="500">
+  <img src="uploads/CP-MOD7-001-03-comentario-registrado.png" alt="CP-MOD7-001 - Comentario registrado correctamente" width="500">
 </p>
 
 Se evidencia que el sistema registró correctamente el comentario y lo mostró dentro del historial o sección de comentarios de la tarea.
@@ -51,7 +51,7 @@ Se evidencia que el sistema registró correctamente el comentario y lo mostró d
 #### Evidencia CP-MOD7-002 — Comentario vacío sin opción de mapeo seleccionada
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-002-01-comentario-vacio-sin-opcion-mapeo.png" alt="CP-MOD7-002 - Comentario vacío sin opción de mapeo seleccionada" width="300">
+  <img src="uploads/CP-MOD7-002-01-comentario-vacio-sin-opcion-mapeo.png" alt="CP-MOD7-002 - Comentario vacío sin opción de mapeo seleccionada" width="300">
 </p>
 
 Se observa que el campo de comentario se encuentra vacío y que el sistema solicita responder si la tarea está completamente mapeada antes de permitir el envío.
@@ -59,7 +59,7 @@ Se observa que el campo de comentario se encuentra vacío y que el sistema solic
 #### Evidencia CP-MOD7-002 — Comentario vacío con opción de mapeo seleccionada
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-002-02-comentario-vacio-con-opcion-mapeo.png" alt="CP-MOD7-002 - Comentario vacío con opción de mapeo seleccionada" width="300">
+  <img src="uploads/CP-MOD7-002-02-comentario-vacio-con-opcion-mapeo.png" alt="CP-MOD7-002 - Comentario vacío con opción de mapeo seleccionada" width="300">
 </p>
 
 Se evidencia que, al seleccionar una opción para indicar si la tarea está completamente mapeada, el sistema permite continuar con el envío aun cuando el comentario permanece vacío.
@@ -67,7 +67,7 @@ Se evidencia que, al seleccionar una opción para indicar si la tarea está comp
 #### Evidencia CP-MOD7-002 — Redirección a la vista del proyecto
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-002-03-redireccion-vista-proyecto.png" alt="CP-MOD7-002 - Redirección a la vista del proyecto" width="650">
+  <img src="uploads/CP-MOD7-002-03-redireccion-vista-proyecto.png" alt="CP-MOD7-002 - Redirección a la vista del proyecto" width="650">
 </p>
 
 Se evidencia que el sistema procesó correctamente el envío de la tarea sin comentario obligatorio y redirigió al usuario a la vista del proyecto.
@@ -87,7 +87,7 @@ Se evidencia que el sistema procesó correctamente el envío de la tarea sin com
 #### Evidencia CP-MOD7-003 — Comentario Markdown ingresado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-003-01-comentario-markdown-ingresado.png" alt="CP-MOD7-003 - Comentario Markdown ingresado" width="350">
+  <img src="uploads/CP-MOD7-003-01-comentario-markdown-ingresado.png" alt="CP-MOD7-003 - Comentario Markdown ingresado" width="350">
 </p>
 
 Se observa que el usuario ingresó un comentario con formato Markdown básico en el campo de comentarios de la tarea.
@@ -95,7 +95,7 @@ Se observa que el usuario ingresó un comentario con formato Markdown básico en
 #### Evidencia CP-MOD7-003 — Vista previa del formato Markdown
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-003-02-vista-previa-markdown.png" alt="CP-MOD7-003 - Vista previa Markdown" width="350">
+  <img src="uploads/CP-MOD7-003-02-vista-previa-markdown.png" alt="CP-MOD7-003 - Vista previa Markdown" width="350">
 </p>
 
 Se evidencia que el sistema muestra una vista previa del contenido con formato Markdown, permitiendo verificar cómo se visualizará el comentario antes de enviarlo.
@@ -103,7 +103,7 @@ Se evidencia que el sistema muestra una vista previa del contenido con formato M
 #### Evidencia CP-MOD7-003 — Comentario Markdown registrado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-003-03-comentario-markdown-registrado.png" alt="CP-MOD7-003 - Comentario Markdown registrado" width="300">
+  <img src="uploads/CP-MOD7-003-03-comentario-markdown-registrado.png" alt="CP-MOD7-003 - Comentario Markdown registrado" width="300">
 </p>
 
 Se evidencia que el sistema registró correctamente el comentario con formato Markdown y lo mostró en la sección correspondiente de la tarea sin afectar la interfaz.
@@ -123,7 +123,7 @@ Se evidencia que el sistema registró correctamente el comentario con formato Ma
 #### Evidencia CP-MOD7-004 — Comentario con mención ingresado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-004-01-comentario-con-mencion-ingresado.png" alt="CP-MOD7-004 - Comentario con mención ingresado" width="350">
+  <img src="uploads/CP-MOD7-004-01-comentario-con-mencion-ingresado.png" alt="CP-MOD7-004 - Comentario con mención ingresado" width="350">
 </p>
 
 Se observa que el usuario ingresó un comentario que incluye una mención a un usuario existente mediante el formato `@usuario`.
@@ -131,7 +131,7 @@ Se observa que el usuario ingresó un comentario que incluye una mención a un u
 #### Evidencia CP-MOD7-004 — Vista previa de la mención
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-004-02-vista-previa-mencion.png" alt="CP-MOD7-004 - Vista previa de la mención" width="300">
+  <img src="uploads/CP-MOD7-004-02-vista-previa-mencion.png" alt="CP-MOD7-004 - Vista previa de la mención" width="300">
 </p>
 
 Se evidencia que el sistema permite visualizar el comentario con la mención antes de enviarlo, sin afectar la interfaz.
@@ -139,7 +139,7 @@ Se evidencia que el sistema permite visualizar el comentario con la mención ant
 #### Evidencia CP-MOD7-004 — Comentario con mención registrado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-004-03-comentario-con-mencion-registrado.png" alt="CP-MOD7-004 - Comentario con mención registrado" width="300">
+  <img src="uploads/CP-MOD7-004-03-comentario-con-mencion-registrado.png" alt="CP-MOD7-004 - Comentario con mención registrado" width="300">
 </p>
 
 Se evidencia que el sistema registró correctamente el comentario con mención dentro de la tarea.
@@ -159,7 +159,7 @@ Se evidencia que el sistema registró correctamente el comentario con mención d
 #### Evidencia CP-MOD7-005 — Mención inexistente ingresada
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-005-01-mencion-inexistente-ingresada.png" alt="CP-MOD7-005 - Mención inexistente ingresada" width="350">
+  <img src="uploads/CP-MOD7-005-01-mencion-inexistente-ingresada.png" alt="CP-MOD7-005 - Mención inexistente ingresada" width="350">
 </p>
 
 Se observa que el usuario ingresó un comentario que incluye una mención a un usuario inexistente.
@@ -167,7 +167,7 @@ Se observa que el usuario ingresó un comentario que incluye una mención a un u
 #### Evidencia CP-MOD7-005 — Vista previa de mención inexistente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-005-02-vista-previa-mencion-inexistente.png" alt="CP-MOD7-005 - Vista previa de mención inexistente" width="350">
+  <img src="uploads/CP-MOD7-005-02-vista-previa-mencion-inexistente.png" alt="CP-MOD7-005 - Vista previa de mención inexistente" width="350">
 </p>
 
 Se evidencia que el sistema permite previsualizar el comentario sin romper la interfaz, aun cuando la mención no corresponde a un usuario existente.
@@ -175,7 +175,7 @@ Se evidencia que el sistema permite previsualizar el comentario sin romper la in
 #### Evidencia CP-MOD7-005 — Comentario con mención inexistente registrado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-005-03-comentario-mencion-inexistente-registrado.png" alt="CP-MOD7-005 - Comentario con mención inexistente registrado" width="350">
+  <img src="uploads/CP-MOD7-005-03-comentario-mencion-inexistente-registrado.png" alt="CP-MOD7-005 - Comentario con mención inexistente registrado" width="350">
 </p>
 
 Se evidencia que el sistema registró correctamente el comentario. La mención inexistente se mostró como texto plano, por lo que no fue resuelta como enlace ni como referencia válida a un usuario del sistema.
@@ -195,7 +195,7 @@ Se evidencia que el sistema registró correctamente el comentario. La mención i
 #### Evidencia CP-MOD7-006 — Panel de notificaciones revisado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-006-01-panel-notificaciones-revisado.png" alt="CP-MOD7-006 - Panel de notificaciones revisado" width="300">
+  <img src="uploads/CP-MOD7-006-01-panel-notificaciones-revisado.png" alt="CP-MOD7-006 - Panel de notificaciones revisado" width="300">
 </p>
 
 Se observa el área de notificaciones del sistema revisada después de haber registrado previamente un comentario con mención a un usuario existente.
@@ -203,7 +203,7 @@ Se observa el área de notificaciones del sistema revisada después de haber reg
 #### Evidencia CP-MOD7-006 — Mención no visible en notificaciones
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-006-02-mencion-no-visible-en-notificaciones.png" alt="CP-MOD7-006 - Mención no visible en notificaciones" width="400">
+  <img src="uploads/CP-MOD7-006-02-mencion-no-visible-en-notificaciones.png" alt="CP-MOD7-006 - Mención no visible en notificaciones" width="400">
 </p>
 
 Se evidencia que la mención registrada en el comentario no aparece como notificación visible en el panel de notificaciones durante la ejecución realizada.
@@ -227,7 +227,7 @@ Durante la prueba se verificó que la mención a un usuario existente fue regist
 #### Evidencia CP-MOD7-007 — Acceso al panel de notificaciones
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-007-01-acceso-panel-notificaciones.png" alt="CP-MOD7-007 - Acceso al panel de notificaciones" width="350">
+  <img src="uploads/CP-MOD7-007-01-acceso-panel-notificaciones.png" alt="CP-MOD7-007 - Acceso al panel de notificaciones" width="350">
 </p>
 
 Se observa que el usuario accede al área o panel de notificaciones desde la interfaz del sistema.
@@ -235,7 +235,7 @@ Se observa que el usuario accede al área o panel de notificaciones desde la int
 #### Evidencia CP-MOD7-007 — Panel de notificaciones cargado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-007-02-panel-notificaciones-cargado.png" alt="CP-MOD7-007 - Panel de notificaciones cargado correctamente" width="350">
+  <img src="uploads/CP-MOD7-007-02-panel-notificaciones-cargado.png" alt="CP-MOD7-007 - Panel de notificaciones cargado correctamente" width="350">
 </p>
 
 Se evidencia que el panel de notificaciones carga correctamente y no presenta errores técnicos visibles durante la consulta.
@@ -255,7 +255,7 @@ Se evidencia que el panel de notificaciones carga correctamente y no presenta er
 #### Evidencia CP-MOD7-008 — Correo electrónico pendiente de validación
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-008-01-correo-electronico-pendiente-validacion.png" alt="CP-MOD7-008 - Correo electrónico pendiente de validación" width="400">
+  <img src="uploads/CP-MOD7-008-01-correo-electronico-pendiente-validacion.png" alt="CP-MOD7-008 - Correo electrónico pendiente de validación" width="400">
 </p>
 
 Se observa que el sistema muestra el correo electrónico asociado al usuario y solicita confirmar la dirección mediante un correo de validación.
@@ -263,7 +263,7 @@ Se observa que el sistema muestra el correo electrónico asociado al usuario y s
 #### Evidencia CP-MOD7-008 — Correo no recibido en bandeja del usuario
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-008-02-correo-no-recibido.png" alt="CP-MOD7-008 - Correo no recibido" width="400">
+  <img src="uploads/CP-MOD7-008-02-correo-no-recibido.png" alt="CP-MOD7-008 - Correo no recibido" width="400">
 </p>
 
 Se evidencia que, durante la ejecución de la prueba, no se recibió el correo de validación en la bandeja del usuario.
@@ -287,7 +287,7 @@ Durante la prueba se verificó que la interfaz informa al usuario que debe confi
 #### Evidencia CP-MOD7-009 — Comentario con etiqueta de grupo ingresado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-009-01-comentario-con-etiqueta-grupo-ingresado.png" alt="CP-MOD7-009 - Comentario con etiqueta de grupo ingresado" width="400">
+  <img src="uploads/CP-MOD7-009-01-comentario-con-etiqueta-grupo-ingresado.png" alt="CP-MOD7-009 - Comentario con etiqueta de grupo ingresado" width="400">
 </p>
 
 Se observa que el usuario ingresó un comentario utilizando una etiqueta de grupo disponible en el editor de comentarios.
@@ -295,7 +295,7 @@ Se observa que el usuario ingresó un comentario utilizando una etiqueta de grup
 #### Evidencia CP-MOD7-009 — Vista previa de etiqueta de grupo
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-009-02-vista-previa-etiqueta-grupo.png" alt="CP-MOD7-009 - Vista previa de etiqueta de grupo" width="400">
+  <img src="uploads/CP-MOD7-009-02-vista-previa-etiqueta-grupo.png" alt="CP-MOD7-009 - Vista previa de etiqueta de grupo" width="400">
 </p>
 
 Se evidencia que el sistema permite previsualizar el comentario con la etiqueta de grupo antes de enviarlo.
@@ -303,7 +303,7 @@ Se evidencia que el sistema permite previsualizar el comentario con la etiqueta 
 #### Evidencia CP-MOD7-009 — Comentario con etiqueta de grupo registrado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-009-03-comentario-etiqueta-grupo-registrado.png" alt="CP-MOD7-009 - Comentario con etiqueta de grupo registrado" width="400">
+  <img src="uploads/CP-MOD7-009-03-comentario-etiqueta-grupo-registrado.png" alt="CP-MOD7-009 - Comentario con etiqueta de grupo registrado" width="400">
 </p>
 
 Se evidencia que el comentario con etiqueta de grupo fue registrado correctamente en la sección de comentarios de la tarea, sin errores visibles en la interfaz.
@@ -323,7 +323,7 @@ Se evidencia que el comentario con etiqueta de grupo fue registrado correctament
 #### Evidencia CP-MOD7-010 — Comentario extenso ingresado
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-010-01-comentario-extenso-ingresado.png" alt="CP-MOD7-010 - Comentario extenso ingresado" width="400">
+  <img src="uploads/CP-MOD7-010-01-comentario-extenso-ingresado.png" alt="CP-MOD7-010 - Comentario extenso ingresado" width="400">
 </p>
 
 Se observa que el usuario ingresó un comentario extenso en el campo de comentarios de la tarea.
@@ -331,7 +331,7 @@ Se observa que el usuario ingresó un comentario extenso en el campo de comentar
 #### Evidencia CP-MOD7-010 — Vista previa del comentario extenso
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-010-02-vista-previa-comentario-extenso.png" alt="CP-MOD7-010 - Vista previa comentario extenso" width="400">
+  <img src="uploads/CP-MOD7-010-02-vista-previa-comentario-extenso.png" alt="CP-MOD7-010 - Vista previa comentario extenso" width="400">
 </p>
 
 Se evidencia que el sistema permite revisar la vista previa del comentario extenso antes de enviarlo, manteniendo una visualización comprensible del contenido.
@@ -339,7 +339,7 @@ Se evidencia que el sistema permite revisar la vista previa del comentario exten
 #### Evidencia CP-MOD7-010 — Comentario extenso registrado correctamente
 
 <p align="center">
-  <img src="uploads/MOD-0007-comunicacion-notificaciones/CP-MOD7-010-03-comentario-extenso-registrado.png" alt="CP-MOD7-010 - Comentario extenso registrado" width="400">
+  <img src="uploads/CP-MOD7-010-03-comentario-extenso-registrado.png" alt="CP-MOD7-010 - Comentario extenso registrado" width="400">
 </p>
 
 Se evidencia que el sistema registró correctamente el comentario extenso dentro de la sección de comentarios de la tarea, sin errores visibles ni pérdida de contenido.

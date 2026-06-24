@@ -14,7 +14,7 @@
 
 | Evidencia |
 | :-- |
-| Catálogo Inicial Completo por Defecto<br><a href="#--------"><img src="uploads/MOD-02-ejecucion-exploracion-proyectos/CP-2001-01-catalogo-defecto.png" width="800px" alt="CP-2001-01 - Catálogo completo sin filtros"></a><br>Captura de la pantalla "Explore Projects" mostrando el listado general de proyectos en su estado inicial. |
+| Catálogo Inicial Completo por Defecto<br><a href="#--------"><img src="uploads/CP-2001-01-catalogo-defecto.png" width="800px" alt="CP-2001-01 - Catálogo completo sin filtros"></a><br>Captura de la pantalla "Explore Projects" mostrando el listado general de proyectos en su estado inicial. |
 
 ---
 
@@ -30,7 +30,7 @@
 
 | Evidencia |
 | :-- |
-| Grilla Filtrada por Estado Activo<br><a href="#--------"><img src="uploads/MOD-02-ejecucion-exploracion-proyectos/CP-2001-02-filtro-activo.png" width="800px" alt="CP-2001-02 - Listado filtrado por proyectos activos"></a><br>Vista de la UI mostrando únicamente las tarjetas que cumplen con la etiqueta de estado 'Activo'. |
+| Grilla Filtrada por Estado Activo<br><a href="#--------"><img src="uploads/CP-2001-02-filtro-activo.png" width="800px" alt="CP-2001-02 - Listado filtrado por proyectos activos"></a><br>Vista de la UI mostrando únicamente las tarjetas que cumplen con la etiqueta de estado 'Activo'. |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Evidencia |
 | :-- |
-| Intersección de Filtros Estado y Dificultad<br><a href="#--------"><img src="uploads/MOD-02-ejecucion-exploracion-proyectos/CP-2001-03-filtro-combinado.png" width="800px" alt="CP-2001-03 - Filtros de Activo y Easy activos"></a><br>Captura de la interfaz de usuario con los selectores de Estado (Activo) y Dificultad (Easy) aplicados a la vez. |
+| Intersección de Filtros Estado y Dificultad<br><a href="#--------"><img src="uploads/CP-2001-03-filtro-combinado.png" width="800px" alt="CP-2001-03 - Filtros de Activo y Easy activos"></a><br>Captura de la interfaz de usuario con los selectores de Estado (Activo) y Dificultad (Easy) aplicados a la vez. |
 
 ---
 
@@ -62,4 +62,4 @@
 
 | Evidencia |
 | :-- |
-| **Selección de los Tres Filtros**<br><a href="#--------"><img src="uploads/MOD-02-ejecucion-exploracion-proyectos/CP-2001-04-interseccion-tres-filtros.png" width="800px" alt="CP-2001-04 - Aplicando los tres filtros en la interfaz"></a><br>Captura del momento de ejecución aplicando los tres criterios simultáneos (Activo, Easy y Campaña Malaria) en la barra superior.<br><br>**Resultado de la Grilla con "0 de 0"**<br><a href="#--------"><img src="uploads/MOD-02-ejecucion-exploracion-proyectos/CP-2001-04-resultado-cero.png" width="800px" alt="CP-2001-04 - Grilla vacía con contador mostrando 0 de 0"></a><br>Vista final de la interfaz tras procesar la consulta; se verifica que las tarjetas se ocultaron y el indicador visual numérico marca 0 de 0 resultados. |
+| **Selección de los Tres Filtros**<br><a href="#--------"><img src="uploads/CP-2001-04-interseccion-tres-filtros.png" width="800px" alt="CP-2001-04 - Aplicando los tres filtros en la interfaz"></a><br>Captura del momento de ejecución aplicando los tres criterios simultáneos (Activo, Easy y Campaña Malaria) en la barra superior.<br><br>**Resultado de la Grilla con "0 de 0"**<br><a href="#--------"><img src="uploads/CP-2001-04-resultado-cero.png" width="800px" alt="CP-2001-04 - Grilla vacía con contador mostrando 0 de 0"></a><br>Vista final de la interfaz tras procesar la consulta; se verifica que las tarjetas se ocultaron y el indicador visual numérico marca 0 de 0 resultados. |
